@@ -38,7 +38,7 @@ const INTENTS = [
   { name: 'languages', pattern: /\b(languages?|speak|spoken languages?|fluent|bilingual)\b/i },
   { name: 'certifications', pattern: /\b(certific\w*|certified|credentials?|accreditations?|coursera|deeplearning\.ai)\b/i },
   { name: 'education', pattern: /\b(educat\w*|degrees?|stud(y|ied)|schools?|universit(y|ies)|college|gpa|graduat\w*|masters?|bachelors?|rutgers)\b/i },
-  { name: 'availability', pattern: /\b(based|located|location|live|lives|where is she|open to|looking for|interested in|available|availability|relocat\w*|hire|hiring)\b/i },
+  { name: 'availability', pattern: /\b(based|located|location|live|lives|living|reside\w*|where is she|open to|looking for|interested in|available|availability|relocat\w*|hire|hiring)\b/i },
   { name: 'hackathons', pattern: /\bhackathons?\b/i, listOnly: true },
   { name: 'projects', pattern: /\b(projects?|built|portfolio pieces)\b/i, listOnly: true },
   { name: 'experience', pattern: /\b(experience|worked|work history|jobs?|internships?|employ\w*|career|roles?)\b/i, listOnly: true },
@@ -409,7 +409,7 @@ export function createEngine(
     education: () => 'Puja\'s education:\n' + data.education.map(e => `**${e.degree}**, ${e.school}. ${e.details}`).join('\n'),
     availability: () => {
       const sentences = splitSentences(data.about).filter(s => /^(Based in|Looking for)/.test(s));
-      return `Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: "${sentences.join(' ')}"`;
+      return `Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: "${sentences.join(' ')}"`;
     },
     hackathons: () => 'Puja\'s hackathons:\n' + data.hackathons.map(h => `**${h.name}** (${h.date}, ${h.team})`).join('\n') + '\nAsk about any of them for details.',
     projects: () => 'Puja\'s projects:\n' + data.projects.map(p => `**${p.name}** (${p.date}): ${p.tech}`).join('\n') + '\nAsk about any of them for details.',
@@ -419,7 +419,7 @@ export function createEngine(
       const [ms, be] = data.education;
       return [
         `Puja holds a ${ms.degree} from ${ms.school} (${ms.details}) and a ${be.degree} from ${be.school} (${be.details}).`,
-        'Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE.',
+        'Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE.',
         'Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox).',
         'In Puja\'s words: "I care about the decisions underneath the code."',
       ].join(' ');

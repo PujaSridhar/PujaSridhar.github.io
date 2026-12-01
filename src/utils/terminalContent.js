@@ -240,10 +240,12 @@ function buildLogHtml() {
 
 <span class="command">[2026-01-06]</span> MILESTONE   MS in Computer Science. Conferred. Done.
 
-<span class="command">[2026-06-01]</span> MIGRATED    San Jose, CA. Already here.
+<span class="command">[2026-06-01]</span> MIGRATED    San Jose, CA.
 
 <span class="command">[2026-06-13]</span> RELEASED    v25.0.0 live.
                          Status: actively seeking first full-time role.
+
+<span class="command">[2026-11]</span>    MIGRATED    Back to Bengaluru, India.
 
 <span class="command">[ACTIVE PROCESSES]</span>
 ◉ Biking           — wind in hair, zero traffic excuses
@@ -270,7 +272,7 @@ function buildVersionHtml() {
 
   Operator:       Puja Sridhar
   Origin:         Bangalore → New Brunswick, NJ
-  Current node:   San Jose, CA
+  Current node:   Bengaluru, India
 
   Core modules:
     <span style="color:var(--color-accent);">◉ AI/ML Engineering      [ACTIVE]</span>
@@ -292,7 +294,7 @@ function buildAvailabilityHtml() {
   return (
     `<div class="skills-category-title">Availability</div>` +
     `Open to <span class="command">SWE</span>, <span class="command">AI</span>, and <span class="command">Data Engineering</span> roles.<br>` +
-    `Location: <span class="command">San Jose, CA</span> - open to remote<br>` +
+    `Location: <span class="command">Bengaluru, India</span> - open to roles in India and the US, and to remote<br>` +
     `Start date: <span class="command">available immediately</span>`
   );
 }
@@ -635,7 +637,7 @@ function buildSudoHireHtml() {
     `Not for a job. Just to know I could.<br>` +
     `(Type <span class="command">sys --alloc</span> if you want to run it.)<br><br>` +
     `MS Computer Science, Rutgers. January 2026.<br>` +
-    `San Jose, CA. Available immediately.<br>` +
+    `Bengaluru, India. Available immediately.<br>` +
     `Looking for roles where intelligence and infrastructure actually have to talk to each other.<br><br>` +
     `Resume: <a href="${RESUME_URL}" target="_blank" rel="noreferrer" class="link">PujaSridhar_Resume.pdf</a><br>` +
     `Schedule: <a href="${CALENDLY_URL}" target="_blank" rel="noreferrer" class="link">Book time with me</a><br><br>` +

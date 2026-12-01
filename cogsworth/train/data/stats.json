@@ -4,7 +4,7 @@
   "duplicate": 71,
   "ungrounded": 0,
   "goldRetrieved": 533,
-  "goldAnyRetrieved": 880,
+  "goldAnyRetrieved": 879,
   "goldNeeded": 1034,
   "droppedContext": 25,
   "byKind": {
@@ -47,5 +47,5 @@
   "train": 998,
   "val": 87,
   "goldRetrievalRate": 0.515,
-  "goldAnyRetrievalRate": 0.851
+  "goldAnyRetrievalRate": 0.85
 }

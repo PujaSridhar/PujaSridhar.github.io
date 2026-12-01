@@ -12,7 +12,7 @@ Random examples from `train.jsonl`, shown as the model sees them. Regenerate wit
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] AI Co-pilot Developer at HumanFractal.ai (Resolute) (February 2023 - May 2023)
 My job was to make her trustworthy. That meant sitting down with a nutritionist and nurses to understand what a good answer actually looks like before writing a single prompt. From those conversations I designed the response logic myself, including the boundary: where Filomena stops answering and routes to a medical professional instead. Getting that line right wasn't a technical problem. It was a judgment call, and it had to be the right one. That's the part of AI development most people skip. We didn't.
@@ -56,7 +56,7 @@ The thing I kept learning: automation is only as smart as the decisions you make
 LocalLens is what happens when you stop treating search as keyword matching and start treating it as intent. A Groq agent parses what you actually mean, live APIs pull real venues, and a second agent scores each one against your vibe (not just your category) before writing you a neighborhood snapshot.
 
 [2] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [3] Project: LocalLens (facts)
 LocalLens. Date: February 2026. Featured project. Tech: FastAPI · React · Groq · Google Places API · Foursquare · WalkScore. GitHub: https://github.com/PujaSridhar/LocalLens. Live demo: https://local-lens-six.vercel.app/.
@@ -76,7 +76,7 @@ LocalLens. Date: February 2026. Featured project. Tech: FastAPI · React · Groq
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Alumni Relations Intern at Vaave (facts)
 Role: Alumni Relations Intern. Company: Vaave. Period: November 2020 - December 2021.
@@ -99,7 +99,7 @@ Full analysis in 15–25 seconds. The parallelism isn't a flex: it's what makes 
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Systems Sandbox (sys namespace) (facts)
 Systems Sandbox (sys namespace). Date: May 2026. Tech: C, WebAssembly, Emscripten, React. GitHub: https://github.com/PujaSridhar/PujaSridhar.github.io. No live demo listed.
@@ -122,7 +122,7 @@ Systems Sandbox (sys namespace) is built with C, WebAssembly, Emscripten, React.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: LocalLens (facts)
 LocalLens. Date: February 2026. Featured project. Tech: FastAPI · React · Groq · Google Places API · Foursquare · WalkScore. GitHub: https://github.com/PujaSridhar/LocalLens. Live demo: https://local-lens-six.vercel.app/.
@@ -142,7 +142,7 @@ LocalLens is built with FastAPI · React · Groq · Google Places API · Foursqu
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Smart Doc Finder
 Smart Doc Finder is built with Python · Redis (Streams + Vector DB + Semantic Cache) · MongoDB · React · Docker. One Redis instance. Three jobs: event streaming, vector database, semantic cache. The architecture was the puzzle. Natural language search that actually works was the point.
@@ -184,7 +184,7 @@ Credit Card Fraud Detection. Date: October 2022. Tech: Python, Scikit-learn, Iso
 Built this on my own because the problem genuinely interested me: how do you find the needle when the haystack has millions of legitimate transactions? Compared Isolation Forest, LOF, and SVM. Isolation Forest won, and the gap between them taught me more about anomaly detection than I expected going in.
 
 [4] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [5] Overview: all skills
 Puja's skills are grouped into 7 areas. Languages: Python, C, SQL, JavaScript, Bash. AI & ML: LLMs, Agentic Pipelines, NLP, Computer Vision, Deep Learning, Transformers, RAG, Vector Search, Prompt Engineering. Data Engineering: Apache Airflow, dbt, PostgreSQL, Redis, MongoDB, Pinecone, ETL/ELT, Data Modeling, Medallion Architecture. Systems: WebAssembly, Emscripten, Memory Allocators, C Systems Programming, WASM ABI. Web & API: FastAPI, Flask, React, Vite, Vercel Serverless, REST APIs. Cloud & Infra: AWS (Lambda, EC2, S3, DynamoDB), Docker, GitHub Actions, CI/CD. Tools: Git, UiPath, Tableau, TensorFlow, Keras, Scikit-learn.
@@ -207,7 +207,7 @@ Tools skills: Git, UiPath, Tableau, TensorFlow, Keras, Scikit-learn.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Sentiment Analysis of Movie Reviews (facts)
 Sentiment Analysis of Movie Reviews. Date: December 2022. Tech: Python, NLP, Scikit-learn, Naive Bayes. Tagline: Naive Bayes on 1,000+ reviews, 95% accuracy. Simple models, done well. GitHub: https://github.com/PujaSridhar/Sentiment-analysis-of-movie-reviews. No live demo listed.
@@ -227,7 +227,7 @@ Sentiment Analysis of Movie Reviews is built with Python, NLP, Scikit-learn, Nai
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] AI Engineering Intern at Pennant Education (facts)
 Role: AI Engineering Intern. Company: Pennant Education. Period: July 2025 - September 2025.
@@ -239,7 +239,7 @@ My first real taste of building AI that has to work inside someone else's constr
 AI & ML skills: LLMs, Agentic Pipelines, NLP, Computer Vision, Deep Learning, Transformers, RAG, Vector Search, Prompt Engineering.
 
 [5] About Puja
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.
 ```
 </details>
 
@@ -253,7 +253,7 @@ Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Eng
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: LexAI (facts)
 LexAI. Date: January 2026. Featured project. Tech: Gemini 2.5 Flash · Vercel Serverless · React 18 (CDN) · Node.js. GitHub: https://github.com/PujaSridhar/Lexai. Live demo: https://lexai-gem.vercel.app/.
@@ -273,7 +273,7 @@ Full analysis in 15–25 seconds. The parallelism isn't a flex: it's what makes 
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Algorithmic Transformation (Independent Set to Clique)
 Algorithmic Transformation (Independent Set to Clique) is built with Python, NetworkX, Pandas, 3D Force Graph. NP reduction made visible: complement graphs, cliques, and 3D force graph output. One of those problems that sounds abstract until you're staring at a graph and realizing the complement is doing all the work. Built the reduction in Python, then made it visible: because math you can see is math you actually understand.
@@ -296,7 +296,7 @@ Algorithmic Transformation (Independent Set to Clique). Date: May 2024. Tech: Py
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: PostHog Engineering Impact Dashboard (facts)
 PostHog Engineering Impact Dashboard. Date: March 2026. Featured project. Tech: Python · Airflow · dbt · PostgreSQL · FastAPI · Redis · React · Vercel. GitHub: https://github.com/PujaSridhar/posthog-impact-dashboard. Live demo: https://posthog-impact-dashboard-pujasridhar2001.vercel.app/.
@@ -316,7 +316,7 @@ PostHog Engineering Impact Dashboard is built with Python · Airflow · dbt · P
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Credit Card Fraud Detection (facts)
 Credit Card Fraud Detection. Date: October 2022. Tech: Python, Scikit-learn, Isolation Forest. Tagline: Isolation Forest beats LOF and SVM on anomaly detection. The gap between them was the education. GitHub: https://github.com/PujaSridhar/Credit_Card_Fraud_Detection. No live demo listed.
@@ -339,7 +339,7 @@ Credit Card Fraud Detection is built with Python, Scikit-learn, Isolation Forest
 Systems Sandbox (sys namespace). Date: May 2026. Tech: C, WebAssembly, Emscripten, React. GitHub: https://github.com/PujaSridhar/PujaSridhar.github.io. No live demo listed.
 
 [2] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [3] Overview: all skills
 Puja's skills are grouped into 7 areas. Languages: Python, C, SQL, JavaScript, Bash. AI & ML: LLMs, Agentic Pipelines, NLP, Computer Vision, Deep Learning, Transformers, RAG, Vector Search, Prompt Engineering. Data Engineering: Apache Airflow, dbt, PostgreSQL, Redis, MongoDB, Pinecone, ETL/ELT, Data Modeling, Medallion Architecture. Systems: WebAssembly, Emscripten, Memory Allocators, C Systems Programming, WASM ABI. Web & API: FastAPI, Flask, React, Vite, Vercel Serverless, REST APIs. Cloud & Infra: AWS (Lambda, EC2, S3, DynamoDB), Docker, GitHub Actions, CI/CD. Tools: Git, UiPath, Tableau, TensorFlow, Keras, Scikit-learn.
@@ -359,7 +359,7 @@ Systems Sandbox (sys namespace) is built with C, WebAssembly, Emscripten, React.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Overview: education (degrees)
 Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0).
@@ -391,7 +391,7 @@ Bachelor of Engineering in Artificial Intelligence and Machine Learning at BMS I
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Sentiment Analysis of Movie Reviews (facts)
 Sentiment Analysis of Movie Reviews. Date: December 2022. Tech: Python, NLP, Scikit-learn, Naive Bayes. Tagline: Naive Bayes on 1,000+ reviews, 95% accuracy. Simple models, done well. GitHub: https://github.com/PujaSridhar/Sentiment-analysis-of-movie-reviews. No live demo listed.
@@ -411,7 +411,7 @@ Sentiment Analysis of Movie Reviews is built with Python, NLP, Scikit-learn, Nai
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Overview: all experience (roles, jobs, internships)
 Puja's portfolio lists 6 roles: AI Engineering Intern at Pennant Education (July 2025 - September 2025); Graduate Teaching Assistant at Rutgers University - School of Communication and Information (September 2024 - December 2025); Computer Science Grader at Rutgers University (September 2024 - December 2025); AI Co-pilot Developer at HumanFractal.ai (Resolute) (February 2023 - May 2023); Data Science Intern at Exposys Data Labs (September 2022 - October 2022); Alumni Relations Intern at Vaave (November 2020 - December 2021).
@@ -437,7 +437,7 @@ I built the map. Residents drop incidents on a Leaflet layer, Gemini auto-catego
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: AI Neighborhood Watch (facts)
 AI Neighborhood Watch. Date: December 2025. Featured project. Tech: Flask · PostgreSQL · Gemini · ElevenLabs · Leaflet.js · Tailwind · pydub. GitHub: https://github.com/PujaSridhar/ai-neighborhood-watch. Live demo: https://ai-neighborhood-watch.vercel.app/.
@@ -451,13 +451,13 @@ AI Neighborhood Watch is built with Flask · PostgreSQL · Gemini · ElevenLabs 
 
 **Visitor:** Whose porftolio is this?
 
-**Cogsworth:** Puja builds things that don't fit a clean job description: agentic pipelines, production data pipelines, and systems demos in C compiled to WebAssembly. Puja holds an MS in Computer Science from Rutgers University, is based in San Jose, and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE.
+**Cogsworth:** Puja builds things that don't fit a clean job description: agentic pipelines, production data pipelines, and systems demos in C compiled to WebAssembly. Puja holds an MS in Computer Science from Rutgers University, is based in Bengaluru, and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE.
 
 <details><summary>Context the model was given</summary>
 
 ```
 [1] About Puja
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.
 
 [2] Overview: education (degrees)
 Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0).
@@ -472,7 +472,7 @@ My MS is from Rutgers, my undergrad in AI/ML is from India, but my actual educat
 Graded assignments covering graph search, probabilistic inference, constraint satisfaction, and deep learning, which meant I had to understand every concept well enough to spot where someone's thinking went wrong, not just whether their output was right.
 
 [6] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 ```
 </details>
 
@@ -486,7 +486,7 @@ Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Eng
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: PostHog Engineering Impact Dashboard
 So I built the whole pipeline. Airflow pulls daily from GitHub, dbt shapes it into something meaningful across six models, FastAPI serves it, Redis caches it with hit/miss transparency, and a React dashboard renders it: leaderboards, trend charts, a custom impact score I designed myself (because the formula matters as much as the infrastructure).
@@ -551,7 +551,7 @@ I built agentic RPA solutions in UiPath to automate grading and internal workflo
 Puja's portfolio lists 6 roles: AI Engineering Intern at Pennant Education (July 2025 - September 2025); Graduate Teaching Assistant at Rutgers University - School of Communication and Information (September 2024 - December 2025); Computer Science Grader at Rutgers University (September 2024 - December 2025); AI Co-pilot Developer at HumanFractal.ai (Resolute) (February 2023 - May 2023); Data Science Intern at Exposys Data Labs (September 2022 - October 2022); Alumni Relations Intern at Vaave (November 2020 - December 2021).
 
 [8] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [9] Alumni Relations Intern at Vaave (November 2020 - December 2021)
 Coordinated alumni outreach across 200+ contacts, organized virtual networking events, and helped build the connective tissue between people who'd already graduated and students figuring out what came next.
@@ -574,7 +574,7 @@ That's the part of AI development most people skip. We didn't. Filomena was buil
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Algorithmic Transformation (Independent Set to Clique) (facts)
 Algorithmic Transformation (Independent Set to Clique). Date: May 2024. Tech: Python, NetworkX, Pandas, 3D Force Graph. Tagline: NP reduction made visible: complement graphs, cliques, and 3D force graph output. GitHub: https://github.com/PujaSridhar/Algorithmic-Transformation. No live demo listed.
@@ -594,7 +594,7 @@ Algorithmic Transformation (Independent Set to Clique) is built with Python, Net
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Overview: all experience (roles, jobs, internships)
 Puja's portfolio lists 6 roles: AI Engineering Intern at Pennant Education (July 2025 - September 2025); Graduate Teaching Assistant at Rutgers University - School of Communication and Information (September 2024 - December 2025); Computer Science Grader at Rutgers University (September 2024 - December 2025); AI Co-pilot Developer at HumanFractal.ai (Resolute) (February 2023 - May 2023); Data Science Intern at Exposys Data Labs (September 2022 - October 2022); Alumni Relations Intern at Vaave (November 2020 - December 2021).
@@ -630,7 +630,7 @@ One of those problems that sounds abstract until you're staring at a graph and r
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: AI Neighborhood Watch (facts)
 AI Neighborhood Watch. Date: December 2025. Featured project. Tech: Flask · PostgreSQL · Gemini · ElevenLabs · Leaflet.js · Tailwind · pydub. GitHub: https://github.com/PujaSridhar/ai-neighborhood-watch. Live demo: https://ai-neighborhood-watch.vercel.app/.
@@ -650,7 +650,7 @@ AI Neighborhood Watch is built with Flask · PostgreSQL · Gemini · ElevenLabs 
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Sentiment Analysis of Movie Reviews (facts)
 Sentiment Analysis of Movie Reviews. Date: December 2022. Tech: Python, NLP, Scikit-learn, Naive Bayes. Tagline: Naive Bayes on 1,000+ reviews, 95% accuracy. Simple models, done well. GitHub: https://github.com/PujaSridhar/Sentiment-analysis-of-movie-reviews. No live demo listed.
@@ -670,7 +670,7 @@ Sentiment Analysis of Movie Reviews is built with Python, NLP, Scikit-learn, Nai
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Silhouette (facts)
 Silhouette. Date: November 2026. Featured project. Tech: Python · OR-Tools CP-SAT · YAML rules engine · CIEDE2000 colour · JavaScript · Mask2Former (W1). Tagline: A styling reasoning engine built on a solver that picks the outfit and explicit rules that explain why it works. GitHub: https://github.com/PujaSridhar/silhouette. No live demo listed.
@@ -693,7 +693,7 @@ The interesting part wasn't the stack. It was deciding what to measure and why.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Emotion Detection from Facial Expressions (facts)
 Emotion Detection from Facial Expressions. Date: March 2023. Tech: Python, TensorFlow, Keras, OpenCV. Tagline: CNN trained on FER-2013, wired into OpenCV for real-time video. 96% accuracy. GitHub: https://github.com/PujaSridhar/Emotion-Recognition-using-Facial-Expressions. No live demo listed.
@@ -713,7 +713,7 @@ Emotion Detection from Facial Expressions is built with Python, TensorFlow, Kera
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Silhouette (facts)
 Silhouette. Date: November 2026. Featured project. Tech: Python · OR-Tools CP-SAT · YAML rules engine · CIEDE2000 colour · JavaScript · Mask2Former (W1). Tagline: A styling reasoning engine built on a solver that picks the outfit and explicit rules that explain why it works. GitHub: https://github.com/PujaSridhar/silhouette. No live demo listed.
@@ -733,7 +733,7 @@ Silhouette is built with Python · OR-Tools CP-SAT · YAML rules engine · CIEDE
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Systems Sandbox (sys namespace) (facts)
 Systems Sandbox (sys namespace). Date: May 2026. Tech: C, WebAssembly, Emscripten, React. GitHub: https://github.com/PujaSridhar/PujaSridhar.github.io. No live demo listed.
@@ -760,7 +760,7 @@ Systems skills: WebAssembly, Emscripten, Memory Allocators, C Systems Programmin
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Sentiment Analysis of Movie Reviews (facts)
 Sentiment Analysis of Movie Reviews. Date: December 2022. Tech: Python, NLP, Scikit-learn, Naive Bayes. Tagline: Naive Bayes on 1,000+ reviews, 95% accuracy. Simple models, done well. GitHub: https://github.com/PujaSridhar/Sentiment-analysis-of-movie-reviews. No live demo listed.
@@ -780,7 +780,7 @@ Sentiment Analysis of Movie Reviews is built with Python, NLP, Scikit-learn, Nai
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Multilingual Health Misinformation Detection (facts)
 Multilingual Health Misinformation Detection. Date: April 2025. Tech: Python, NLP, Transformers. Tagline: Transformer model that flags false health claims across languages, including ones monolingual models quietly miss. GitHub: https://github.com/PujaSridhar/Multilingual-Health-Misinformation-Detection. No live demo listed.
@@ -800,7 +800,7 @@ Health misinformation doesn't stay in one language, and neither should the tools
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Silhouette (facts)
 Silhouette. Date: November 2026. Featured project. Tech: Python · OR-Tools CP-SAT · YAML rules engine · CIEDE2000 colour · JavaScript · Mask2Former (W1). Tagline: A styling reasoning engine built on a solver that picks the outfit and explicit rules that explain why it works. GitHub: https://github.com/PujaSridhar/silhouette. No live demo listed.
@@ -820,7 +820,7 @@ Silhouette is built with Python · OR-Tools CP-SAT · YAML rules engine · CIEDE
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Overview: all skills
 Puja's skills are grouped into 7 areas. Languages: Python, C, SQL, JavaScript, Bash. AI & ML: LLMs, Agentic Pipelines, NLP, Computer Vision, Deep Learning, Transformers, RAG, Vector Search, Prompt Engineering. Data Engineering: Apache Airflow, dbt, PostgreSQL, Redis, MongoDB, Pinecone, ETL/ELT, Data Modeling, Medallion Architecture. Systems: WebAssembly, Emscripten, Memory Allocators, C Systems Programming, WASM ABI. Web & API: FastAPI, Flask, React, Vite, Vercel Serverless, REST APIs. Cloud & Infra: AWS (Lambda, EC2, S3, DynamoDB), Docker, GitHub Actions, CI/CD. Tools: Git, UiPath, Tableau, TensorFlow, Keras, Scikit-learn.
@@ -843,7 +843,7 @@ Languages skills: Python, C, SQL, JavaScript, Bash.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Graduate Teaching Assistant at Rutgers University - School of Communication and Information (facts)
 Role: Graduate Teaching Assistant. Company: Rutgers University - School of Communication and Information. Period: September 2024 - December 2025.
@@ -869,7 +869,7 @@ That's a different kind of understanding than passing a course.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: LocalLens
 "Cafe" returns every coffee shop within two miles. That's not what you asked. You asked for the cozy one with good wifi that isn't too loud on a Tuesday afternoon.
@@ -898,7 +898,7 @@ LocalLens is what happens when you stop treating search as keyword matching and 
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Algorithmic Transformation (Independent Set to Clique)
 Algorithmic Transformation (Independent Set to Clique) is built with Python, NetworkX, Pandas, 3D Force Graph. NP reduction made visible: complement graphs, cliques, and 3D force graph output. One of those problems that sounds abstract until you're staring at a graph and realizing the complement is doing all the work. Built the reduction in Python, then made it visible: because math you can see is math you actually understand.
@@ -921,7 +921,7 @@ Algorithmic Transformation (Independent Set to Clique). Date: May 2024. Tech: Py
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Overview: all projects
 Puja's portfolio lists 14 projects: FinSight (November 2026, featured); Silhouette (November 2026, featured); PostHog Engineering Impact Dashboard (March 2026, featured); LocalLens (February 2026, featured); LexAI (January 2026, featured); AI Neighborhood Watch (December 2025, featured); Smart Doc Finder (August 2025, featured); Systems Sandbox (sys namespace) (May 2026); AI Bot Rescue Mission (March 2024); Algorithmic Transformation (Independent Set to Clique) (May 2024); Multilingual Health Misinformation Detection (April 2025); Emotion Detection from Facial Expressions (March 2023); Sentiment Analysis of Movie Reviews (December 2022); Credit Card Fraud Detection (October 2022).
@@ -947,7 +947,7 @@ Systems Sandbox (sys namespace) is built with C, WebAssembly, Emscripten, React.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: AI Neighborhood Watch (facts)
 AI Neighborhood Watch. Date: December 2025. Featured project. Tech: Flask · PostgreSQL · Gemini · ElevenLabs · Leaflet.js · Tailwind · pydub. GitHub: https://github.com/PujaSridhar/ai-neighborhood-watch. Live demo: https://ai-neighborhood-watch.vercel.app/.
@@ -967,7 +967,7 @@ AI Neighborhood Watch is built with Flask · PostgreSQL · Gemini · ElevenLabs 
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Skills: Web & API
 Web & API skills: FastAPI, Flask, React, Vite, Vercel Serverless, REST APIs.
@@ -999,7 +999,7 @@ The interesting part wasn't the stack. It was deciding what to measure and why.
 
 ```
 [1] Profile: Puja Sridhar
-Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
+Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other. Education: Masters of Science in Computer Science, Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0); Bachelor of Engineering in Artificial Intelligence and Machine Learning, BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Contact: email pujasridhar28@gmail.com, LinkedIn https://www.linkedin.com/in/pujasridhar/, GitHub https://github.com/pujasridhar.
 
 [2] Project: Algorithmic Transformation (Independent Set to Clique)
 One of those problems that sounds abstract until you're staring at a graph and realizing the complement is doing all the work. Built the reduction in Python, then made it visible: because math you can see is math you actually understand.

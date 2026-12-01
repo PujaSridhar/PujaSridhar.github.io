@@ -178,9 +178,9 @@ export function buildDataset({ seed = 7 } = {}) {
   // ----- who is Puja, location, goals, contact -----
   const roles = 'AI Engineering, Data Engineering, ML Engineering, or SWE';
   const aboutAnswer = () => R.pick([
-    `Puja Sridhar is an engineer based in San Jose with an MS in Computer Science from Rutgers (GPA 3.8/4.0) and an undergrad in AI/ML from India. Puja's work spans agentic systems like LexAI and LocalLens, data pipelines like the PostHog Engineering Impact Dashboard, and C compiled to WebAssembly. Puja is looking for roles in ${roles}.`,
-    `Puja builds things that don't fit a clean job description: agentic pipelines, production data pipelines, and systems demos in C compiled to WebAssembly. Puja holds an MS in Computer Science from Rutgers University, is based in San Jose, and is looking for roles in ${roles}.`,
-    `Puja is based in San Jose and holds a Masters of Science in Computer Science from Rutgers. Puja cares about the decisions underneath the code, and the portfolio covers AI agents, data engineering and systems work. Puja is looking for roles in ${roles}.`,
+    `Puja Sridhar is an engineer based in Bengaluru with an MS in Computer Science from Rutgers (GPA 3.8/4.0) and an undergrad in AI/ML from India. Puja's work spans agentic systems like LexAI and LocalLens, data pipelines like the PostHog Engineering Impact Dashboard, and C compiled to WebAssembly. Puja is looking for roles in ${roles}.`,
+    `Puja builds things that don't fit a clean job description: agentic pipelines, production data pipelines, and systems demos in C compiled to WebAssembly. Puja holds an MS in Computer Science from Rutgers University, is based in Bengaluru, and is looking for roles in ${roles}.`,
+    `Puja is based in Bengaluru and holds a Masters of Science in Computer Science from Rutgers. Puja cares about the decisions underneath the code, and the portfolio covers AI agents, data engineering and systems work. Puja is looking for roles in ${roles}.`,
   ]);
   for (const t of ['Who is {O}?', 'Tell me about {O}', 'Who is Puja Sridhar?', 'Give me a quick intro to Puja', 'What does {S} do?', 'Summarize {P} background', 'What is {P} background?', 'Introduce Puja', 'What kind of engineer is {S}?', 'Describe Puja in a few sentences',
     // "Who is Puja?" itself is an eval question, so it never reaches training; these paraphrases keep the
@@ -192,16 +192,16 @@ export function buildDataset({ seed = 7 } = {}) {
     for (let i = 0; i < 2; i++) add('about', fill(t, R), aboutAnswer(), { gold: [{ section: 'about' }, { id: 'overview:education' }] });
   }
   for (const t of ['Where is {S} based?', 'Where does {S} live?', 'Which city is {S} in?', 'Is {S} in the Bay Area?', 'Where is {S} located?']) {
-    add('location', fill(t, R), R.pick(['Puja is based in San Jose.', 'Puja is based in San Jose, and is looking for roles in ' + roles + '.']), { gold: [{ section: 'about' }], allow: [] });
+    add('location', fill(t, R), R.pick(['Puja is based in Bengaluru.', 'Puja is based in Bengaluru, and is looking for roles in ' + roles + '.']), { gold: [{ section: 'about' }], allow: [] });
   }
   for (const t of ['What roles is {S} looking for?', 'What kind of job does {S} want?', 'Is {S} job hunting?', 'Is {S} open to work?', 'What positions interest {O}?', 'Is {S} looking for a job?']) {
     add('goals', fill(t, R), R.pick([
       `Yes. Puja is looking for roles in ${roles}, anywhere intelligence and infrastructure actually have to talk to each other.`,
-      `Puja is looking for roles in ${roles}. Puja is based in San Jose.`,
+      `Puja is looking for roles in ${roles}. Puja is based in Bengaluru.`,
     ]), { gold: [{ section: 'about' }] });
   }
   for (const t of ['Is {S} open to relocation?', 'Would {S} work remotely?', 'Can {S} relocate?', 'Is {S} open to remote roles?']) {
-    add('goals', fill(t, R), `Puja is based in San Jose. I don't have anything in Puja's portfolio about relocation or remote work, so it's best to ask Puja directly at ${email}.`, { gold: [{ section: 'about' }, { section: 'contact' }], allow: ['relocation', 'remote', 'relocate', 'remotely'] });
+    add('goals', fill(t, R), `Puja is based in Bengaluru. I don't have anything in Puja's portfolio about relocation or remote work, so it's best to ask Puja directly at ${email}.`, { gold: [{ section: 'about' }, { section: 'contact' }], allow: ['relocation', 'remote', 'relocate', 'remotely'] });
   }
   const contactAnswers = [
     `You can reach Puja by email at ${email}, on LinkedIn at ${data.contact.linkedin}, or on GitHub at ${data.contact.github}.`,
