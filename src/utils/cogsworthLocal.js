@@ -11,6 +11,24 @@ export const OWN_MODEL_ID = 'Pujasridhar/cogsworth-0.5b';
 export const OWN_MODEL_FOLDER = 'cogsworth-web';
 export const OWN_MODEL_DOWNLOAD = '~500 MB';
 
+// True when the visitor is probably on a phone or on mobile or slow data, where a ~500 MB download is a bad
+// surprise. Takes { coarsePointer, connection } so it can be tested without a browser.
+export function shouldWarnBeforeDownload({ coarsePointer = false, connection = null } = {}) {
+  if (coarsePointer) return true;
+  if (!connection) return false;
+  if (connection.saveData) return true;
+  if (connection.type === 'cellular') return true;
+  return ['slow-2g', '2g', '3g'].includes(connection.effectiveType);
+}
+
+export function browserDownloadContext() {
+  if (typeof window === 'undefined') return {};
+  return {
+    coarsePointer: Boolean(window.matchMedia?.('(pointer: coarse)').matches),
+    connection: navigator.connection || navigator.mozConnection || navigator.webkitConnection || null,
+  };
+}
+
 export async function engineFallbackAnswer(prompt) {
   const { localFallbackAnswer } = await import('../../cogsworth/fallback.js');
   return localFallbackAnswer(prompt);

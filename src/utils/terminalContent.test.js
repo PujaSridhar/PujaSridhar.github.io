@@ -63,6 +63,10 @@ describe('clickable commands', () => {
     expect(getBootEntry().html).toContain('data-cmd="help"');
   });
 
+  it('points visitors to the fine-tuned model from the boot text', () => {
+    expect(getBootEntry().html).toContain('data-cmd="cogsworth --model"');
+  });
+
   it('tells visitors they can tap "help" in the boot text', () => {
     expect(getBootEntry().html).toContain('Type or tap <span');
   });

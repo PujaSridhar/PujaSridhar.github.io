@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { portfolioData } from '../../portfolio-data.js';
-import { describeDownload, engineFallbackAnswer, loadOwnModel, OWN_MODEL_ID } from './cogsworthLocal.js';
+import { describeDownload, engineFallbackAnswer, loadOwnModel, OWN_MODEL_ID, shouldWarnBeforeDownload } from './cogsworthLocal.js';
 
 describe('cogsworthLocal', () => {
   it('answers from the engine when the server is unreachable', async () => {
@@ -18,5 +18,14 @@ describe('cogsworthLocal', () => {
   it('refuses to load a model that is not published', async () => {
     if (OWN_MODEL_ID) return;
     await expect(loadOwnModel()).rejects.toThrow(/not published/);
+  });
+
+  it('asks first on phones and on mobile or slow data, not on a laptop over Wi-Fi', () => {
+    expect(shouldWarnBeforeDownload({ coarsePointer: true })).toBe(true);
+    expect(shouldWarnBeforeDownload({ connection: { saveData: true } })).toBe(true);
+    expect(shouldWarnBeforeDownload({ connection: { type: 'cellular', effectiveType: '4g' } })).toBe(true);
+    expect(shouldWarnBeforeDownload({ connection: { effectiveType: '3g' } })).toBe(true);
+    expect(shouldWarnBeforeDownload({ connection: { type: 'wifi', effectiveType: '4g' } })).toBe(false);
+    expect(shouldWarnBeforeDownload({})).toBe(false);
   });
 });

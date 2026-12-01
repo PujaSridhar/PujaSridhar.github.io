@@ -1,6 +1,7 @@
 import { portfolioData } from '../../portfolio-data.js';
 import { CALENDLY_URL, COMMAND_GROUPS, COMMAND_MANUALS, COMMAND_NAMES, EMAIL_HREF, RESUME_URL, THEMES } from '../constants/terminal.js';
 import { formatBreaks, makeOutputEntry } from './terminalHelpers.js';
+import { OWN_MODEL_ID } from './cogsworthLocal.js';
 
 // A command name the visitor can click or tap to run, as if they had typed it.
 // It looks like any other command name; App.jsx handles the click via data-cmd.
@@ -18,7 +19,10 @@ export function getBootEntry() {
     `I'm still working on the answer.<br>` +
     `So far: production pipelines, parallel agents, and one memory allocator compiled to WebAssembly at 2am.<br><br>` +
     `Type or tap ${runnableCommand('help', "'help'")} to see what's here, or ask Cogsworth anything —<br>` +
-    `it answers from my actual portfolio, not from thin air.`
+    `it answers from my actual portfolio, not from thin air.` +
+    (OWN_MODEL_ID
+      ? `<br><br>Want to see something I built from scratch? Tap ${runnableCommand('cogsworth --model')} to run my own fine-tuned model in your browser.`
+      : '')
   );
 }
 

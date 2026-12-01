@@ -227,7 +227,7 @@ export const COMMAND_MANUALS = {
   'cogsworth --model': {
     summary: "Try Puja's own fine-tuned model, running in your browser.",
     usage: 'cogsworth --model [on|off]',
-    description: `Without an argument, explains the model. "on" downloads it (${OWN_MODEL_DOWNLOAD}, once) and lets it answer; replies it can't back with the portfolio fall back to the engine. "off" returns to the default assistant.`,
+    description: `Without an argument, explains the model. "on" downloads it (${OWN_MODEL_DOWNLOAD}, once) and lets it answer; replies it can't back with the portfolio fall back to the engine. "off" returns to the default assistant. On phones and mobile data it asks first; "on --anyway" downloads regardless.`,
   },
   'cogsworth --version': {
     summary: 'Show the current Cogsworth release metadata.',
