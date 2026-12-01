@@ -3,6 +3,10 @@
 import 'dotenv/config';
 import { Pinecone } from '@pinecone-database/pinecone';
 import { GoogleGenAI } from '@google/genai';
+import { portfolioData } from '../portfolio-data.js';
+import { buildProfileContext } from '../cogsworth/profile-context.js';
+
+const PROFILE_CONTEXT = buildProfileContext(portfolioData);
 
 const pinecone = new Pinecone({ apiKey: process.env.PINECONE_API_KEY });
 const index = pinecone.index('portfolio-rag');
@@ -85,8 +89,13 @@ export default async function handler(req, res) {
             // 4. Construct the augmented prompt
             const augmentedPrompt = `
         You are an AI assistant for Puja Sridhar's portfolio.
-        Use the following pieces of context to answer the question at the end.
-        If you don't know the answer from the context, just say that you don't have that information.
+        Use the profile and the context below to answer the question at the end.
+        For broad questions about who Puja is or what she does, answer from the profile first: what she builds,
+        her education, her experience and her featured projects. Mention languages or certificates only when asked.
+        If you don't know the answer from the profile or the context, just say that you don't have that information.
+
+        Profile:
+        ${PROFILE_CONTEXT}
 
         Context:
         ${context}
