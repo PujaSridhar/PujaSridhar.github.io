@@ -7,6 +7,8 @@
 // Hugging Face model id of the browser build (the cogsworth-web folder from Kaggle run 4). Empty hides the
 // "cogsworth --model" command. See cogsworth/train/README.md, "Put the model on the site".
 export const OWN_MODEL_ID = 'Pujasridhar/cogsworth-0.5b';
+// Folder inside that repo holding the files ('' when they sit at the top level).
+export const OWN_MODEL_FOLDER = 'cogsworth-web';
 export const OWN_MODEL_DOWNLOAD = '~500 MB';
 
 export async function engineFallbackAnswer(prompt) {
@@ -30,7 +32,7 @@ export function loadOwnModel({ onProgress } = {}) {
         import('../../portfolio-data.js'),
         import('../../cogsworth/train/runtime.js'),
       ]);
-      const generate = await createTransformersGenerator({ model: OWN_MODEL_ID, dtype: 'q8', onProgress });
+      const generate = await createTransformersGenerator({ model: OWN_MODEL_ID, folder: OWN_MODEL_FOLDER, dtype: 'q8', onProgress });
       return createModelResponder({ engine: createEngine(portfolioData), data: portfolioData, generate });
     })();
     responderPromise.catch(() => {

@@ -126,7 +126,9 @@ stays the default for everyone else. The command stays hidden until the model is
    `onnx/model_quantized.onnx`, about 500 MB for the 0.5B).
 2. On huggingface.co, create a **public** model repo (for example `cogsworth-0.5b`) and upload the *contents* of
    `cogsworth-web/`, keeping the `onnx/` subfolder. The browser downloads it from there, so it has to be public.
-3. Set `OWN_MODEL_ID` in `src/utils/cogsworthLocal.js` to `"<your-hf-username>/cogsworth-0.5b"` and deploy.
+3. Set `OWN_MODEL_ID` in `src/utils/cogsworthLocal.js` to `"<your-hf-username>/cogsworth-0.5b"` and deploy. If you
+   uploaded the `cogsworth-web` folder itself rather than its contents, set `OWN_MODEL_FOLDER` to `'cogsworth-web'`
+   (the default here), otherwise to `''`.
 
 Ship the 0.5B, not the 1.5B: the 1.5B's browser build is about three times larger, too heavy for most visitors.
 

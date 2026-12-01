@@ -67,8 +67,11 @@ async function loadTransformers() {
  * `model` is a Hugging Face model id (e.g. "your-name/cogsworth-0.5b") or, in Node, a local folder
  * produced by export_onnx.py. dtype 'q4' or 'q8' picks onnx/model_q4.onnx or onnx/model_quantized.onnx.
  */
-export async function createTransformersGenerator({ model, dtype = 'q8', device, onProgress } = {}) {
+// `folder` is for a Hugging Face repo that keeps the browser build in a subfolder (e.g. "cogsworth-web/")
+// instead of at its top level.
+export async function createTransformersGenerator({ model, dtype = 'q8', device, onProgress, folder } = {}) {
   const { pipeline, env } = await loadTransformers();
+  if (folder) env.remotePathTemplate = `{model}/resolve/{revision}/${folder.replace(/^\/+|\/+$/g, '')}/`;
   let modelId = model;
   if (typeof window === 'undefined' && model && (model.startsWith('/') || model.startsWith('.'))) {
     const { resolve, dirname, basename } = await import('node:path');
