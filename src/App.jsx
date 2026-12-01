@@ -17,7 +17,7 @@ import {
 } from './utils/terminalContent.js';
 import { getFollowScrollTop, makeCommandEntry, makeComponentEntry, makeOutputEntry, parseMarkdown } from './utils/terminalHelpers.js';
 import { applyTheme, getSavedTheme } from './utils/themeUtils.js';
-import { OWN_MODEL_DOWNLOAD, OWN_MODEL_ID, describeDownload, engineFallbackAnswer, loadOwnModel } from './utils/cogsworthLocal.js';
+import { OWN_MODEL_DOWNLOAD, OWN_MODEL_ID, browserDownloadContext, describeDownload, engineFallbackAnswer, loadOwnModel, shouldWarnBeforeDownload } from './utils/cogsworthLocal.js';
 
 function getSharedPrefix(matches) {
   return matches.reduce((prefix, command) => {
@@ -402,7 +402,7 @@ export default function App() {
     setInputValue('');
   }
 
-  function handleModelCommand(action) {
+  function handleModelCommand(action, confirmed = false) {
     const say = (html) => setTerminalHistory((previous) => [...previous, makeOutputEntry(html)]);
 
     if (action === 'off') {
@@ -423,6 +423,14 @@ export default function App() {
 
     if (ownModelRef.current) {
       say("Puja's model is already answering. Ask anything.");
+      return;
+    }
+
+    if (!confirmed && shouldWarnBeforeDownload(browserDownloadContext())) {
+      say(
+        `Heads up: the model is a ${OWN_MODEL_DOWNLOAD} download and runs slowly on phones, so it's best tried on a laptop over Wi-Fi.<br>` +
+          `To download it here anyway, type <span class="command">cogsworth --model on --anyway</span>.`
+      );
       return;
     }
 
@@ -456,11 +464,11 @@ export default function App() {
     const normalizedInput = COMMAND_NAMES.includes(normalizedFullInput) ? normalizedFullInput : commandToken.toLowerCase();
     let commandEntries;
 
-    const modelMatch = OWN_MODEL_ID && normalizedFullInput.match(/^cogsworth\s+--model(?:\s+(on|off))?$/);
+    const modelMatch = OWN_MODEL_ID && normalizedFullInput.match(/^cogsworth\s+--model(?:\s+(on|off)(\s+--anyway)?)?$/);
     if (modelMatch) {
       recordCommand(userInput);
       setTerminalHistory((previous) => [...previous, makeCommandEntry(userInput)]);
-      handleModelCommand(modelMatch[1]);
+      handleModelCommand(modelMatch[1], Boolean(modelMatch[2]));
       return;
     }
 
