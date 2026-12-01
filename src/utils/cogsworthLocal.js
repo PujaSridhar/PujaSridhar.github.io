@@ -4,9 +4,9 @@
 // - an opt-in: "cogsworth --model on" downloads Puja's own fine-tuned model and answers with it, behind the
 //   grounding guard that falls back to the engine whenever an answer isn't backed by the portfolio.
 
-// Hugging Face model id of the browser build (the cogsworth-web folder from the Kaggle run). Empty hides the
+// Hugging Face model id of the browser build (the cogsworth-web folder from Kaggle run 4). Empty hides the
 // "cogsworth --model" command. See cogsworth/train/README.md, "Put the model on the site".
-export const OWN_MODEL_ID = '';
+export const OWN_MODEL_ID = 'Pujasridhar/cogsworth-0.5b';
 export const OWN_MODEL_DOWNLOAD = '~500 MB';
 
 export async function engineFallbackAnswer(prompt) {
