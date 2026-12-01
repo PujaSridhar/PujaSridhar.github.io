@@ -185,7 +185,7 @@ npm run preview    # local preview of the production build
 
 ## Contact
 
-Built by Puja Sridhar — MS in CS, Rutgers University. Based in San Jose, CA.
+Built by Puja Sridhar — MS in CS, Rutgers University. Based in Bengaluru, India.
 
 - [linkedin.com/in/pujasridhar](https://www.linkedin.com/in/pujasridhar/)
 - [github.com/pujasridhar](https://github.com/pujasridhar)

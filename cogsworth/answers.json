@@ -23,7 +23,7 @@
   },
   {
     "q": "Who is Puja?",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -34,7 +34,7 @@
   },
   {
     "q": "Tell me about Puja",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -45,7 +45,7 @@
   },
   {
     "q": "Give me a quick summary of Puja's background",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -56,7 +56,7 @@
   },
   {
     "q": "What is Puja's background?",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -67,7 +67,7 @@
   },
   {
     "q": "Introduce Puja Sridhar",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -78,7 +78,7 @@
   },
   {
     "q": "What does Puja do?",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -89,7 +89,7 @@
   },
   {
     "q": "What is Puja passionate about building?",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -100,7 +100,7 @@
   },
   {
     "q": "Tell me about yourself",
-    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in San Jose and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
+    "a": "Puja holds a Masters of Science in Computer Science from Rutgers University, The State University of New Jersey (Graduated Jan 2026 | GPA: 3.8/4.0) and a Bachelor of Engineering in Artificial Intelligence and Machine Learning from BMS Institute of Technology and Management, India (Graduated May 2023 | GPA: 8.64/10.0). Puja is based in Bengaluru and is looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE. Recent work spans data pipelines (Airflow, dbt, FastAPI and Redis in the PostHog Engineering Impact Dashboard), multi-agent LLM systems (five agents in LexAI, two of them in parallel), and C systems compiled to WebAssembly (Systems Sandbox). In Puja's words: \"I care about the decisions underneath the code.\"",
     "intent": "about",
     "entity": null,
     "sources": [
@@ -111,7 +111,7 @@
   },
   {
     "q": "Where is she based?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -122,7 +122,7 @@
   },
   {
     "q": "Where does Puja live?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -133,7 +133,7 @@
   },
   {
     "q": "What is Puja's current location?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -144,7 +144,7 @@
   },
   {
     "q": "What kind of roles is she looking for?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -155,7 +155,7 @@
   },
   {
     "q": "Is Puja open to new roles?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -166,7 +166,7 @@
   },
   {
     "q": "Is she available for hire?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -177,7 +177,7 @@
   },
   {
     "q": "What positions is Puja interested in?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -188,7 +188,7 @@
   },
   {
     "q": "Is Puja looking for full-time opportunities?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [
@@ -210,7 +210,7 @@
   },
   {
     "q": "Where is she located right now?",
-    "a": "Puja is based in San Jose and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in San Jose. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
+    "a": "Puja is based in Bengaluru and is open to AI Engineering, Data Engineering, ML Engineering, or SWE roles. In Puja's words: \"Based in Bengaluru. Looking for roles in AI Engineering, Data Engineering, ML Engineering, or SWE, anywhere intelligence and infrastructure actually have to talk to each other.\"",
     "intent": "availability",
     "entity": null,
     "sources": [

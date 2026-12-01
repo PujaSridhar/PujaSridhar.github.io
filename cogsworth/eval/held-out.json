@@ -1,6 +1,6 @@
 [
   { "q": "Hey there!", "contains": ["Cogsworth"] },
-  { "q": "What city is Puja currently living in?", "contains": ["San Jose"] },
+  { "q": "What city is Puja currently living in?", "contains": ["Bengaluru"] },
   { "q": "How do I send Puja an email?", "contains": ["pujasridhar28@gmail.com"] },
   { "q": "Where can I see Puja's code repositories?", "contains": ["github.com/pujasridhar"] },
   { "q": "What university did Puja attend in New Jersey?", "contains": ["Rutgers"] },

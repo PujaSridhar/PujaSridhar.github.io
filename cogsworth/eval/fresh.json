@@ -1,6 +1,6 @@
 [
   { "q": "what does puja do", "contains": ["AI"] },
-  { "q": "Is she open to relocating or remote work?", "contains": ["San Jose"] },
+  { "q": "Is she open to relocating or remote work?", "contains": ["Bengaluru"] },
   { "q": "When did Puja graduate from Rutgers?", "contains": ["Jan 2026"] },
   { "q": "What degree does she have?", "contains": ["Computer Science"] },
   { "q": "Tell me about her experience at HumanFractal", "contains": ["AI Co-pilot"] },
