@@ -300,10 +300,11 @@ export function buildDataset({ seed = 7 } = {}) {
   const byDate = [...data.projects].sort((a, b) => dateValue(b.date) - dateValue(a.date));
   const newest = byDate.filter(p => dateValue(p.date) === dateValue(byDate[0].date));
   for (const t of ["What's {P} most recent project?", 'What is {S} working on now?', 'Latest project?', "What's the newest thing {S} built?"]) {
-    add('project-list', fill(t, R), `The most recent projects in Puja's portfolio are ${joinList(newest.map(p => p.name))}, both from ${newest[0].date}. ${PROJECT_FACTS[newest[0].slug].what}`, { gold: [{ id: 'overview:projects' }, { entity: newest[0].name }] });
+    add('project-list', fill(t, R), `${newest.length === 1 ? `The most recent project in Puja's portfolio is ${newest[0].name}, from` : `The most recent projects in Puja's portfolio are ${joinList(newest.map(p => p.name))}, ${newest.length === 2 ? 'both' : 'all'} from`} ${newest[0].date}. ${PROJECT_FACTS[newest[0].slug].what}`, { gold: [{ id: 'overview:projects' }, { entity: newest[0].name }] });
   }
 
   const projectAliases = {
+    blackbox: ['Agent Black Box', 'agent black box', 'the black box'],
     finsight: ['FinSight', 'finsight'],
     silhouette: ['Silhouette'],
     posthog: ['the PostHog dashboard', 'the PostHog Engineering Impact Dashboard', 'PostHog'],

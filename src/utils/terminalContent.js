@@ -323,6 +323,23 @@ function buildExperienceHtml() {
 }
 
 const FEATURED_PROJECTS = {
+  blackbox: {
+    name: 'Agent Black Box',
+    tagline: 'Analytics for a single agent run, from the trace file it already writes. No SDK, no vendor, no model calls',
+    tech: 'Python · DuckDB · Claude Code + Codex CLI traces · Claude Code hooks',
+    github: 'https://github.com/PujaSridhar/agent-blackbox',
+    live: null,
+    pipeline: [
+      'Read a Claude Code or Codex CLI trace file as it is; nothing to install in the agent',
+      'Load every event into DuckDB and rebuild the call graph, including subagents and resumed sessions',
+      'Price each message by cache tier, so a long cached prefix being rebuilt shows up as cost',
+      'Six detectors find wasted work (retry loops, edit thrash, error clusters and more) and price it',
+      'Every report replays byte-identical from its own event store, checked in CI',
+      'The same detectors run as a Claude Code hook that stops a retry loop while it happens',
+    ],
+    highlight:
+      'Checked against 5,763 agent runs labelled by a published study: 82% of flagged turns were waste by the study\'s own judge (89.5% for retry loops), in under six seconds. Precise, not complete: it catches only part of the waste.',
+  },
   finsight: {
     name: 'FinSight',
     tagline: 'Fine-tuned Mistral-7B that turns earnings press releases into structured JSON',
