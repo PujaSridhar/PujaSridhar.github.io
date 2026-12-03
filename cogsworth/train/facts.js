@@ -9,6 +9,13 @@
 // Keys are project slugs, experience company names and hackathon names from portfolio-data.js.
 
 export const PROJECT_FACTS = {
+  blackbox: {
+    what: 'Agent Black Box reads the trace a coding agent already writes, from Claude Code or Codex CLI, and turns it into structured analytics: a call graph, cost broken down by cache tier, and six detectors for wasted work such as retry loops and edit thrash.',
+    problem: 'Coding agents like Claude Code and Codex CLI already write a trace of every run, and Agent Black Box reads that file with no SDK to add, no vendor and no model calls.',
+    how: 'Every report can be replayed byte-identical from its own event store, and CI checks that on every supported Python and both operating systems, so a finding is something anyone can re-derive rather than take on trust.',
+    detail: 'The same detectors also run as a Claude Code hook that stops a retry loop while it is happening.',
+    status: 'Puja checked it against 5,763 agent runs whose waste a published study had labelled: 82% of the turns it flags were waste by the study\'s own judge (89.5% for retry loops), and the whole set ran in under six seconds. It catches only part of the waste, and the README says so.',
+  },
   finsight: {
     what: 'FinSight fine-tunes Mistral-7B-Instruct with QLoRA to read an earnings press release and return its key figures as JSON: revenue, net income, diluted EPS and the period end.',
     problem: 'When a company reports a quarter, the four numbers a trading desk wants first sit in a press release next to year-ago and year-to-date figures that look almost the same.',

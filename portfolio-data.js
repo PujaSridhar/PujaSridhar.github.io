@@ -61,6 +61,20 @@ export const portfolioData = {
     ],
     projects: [
         {
+            name: "Agent Black Box",
+            slug: "blackbox",
+            tagline: "Reads the trace a coding agent already writes and shows what the run cost and where it wasted work",
+            tech: "Python · DuckDB · Claude Code + Codex CLI traces · Claude Code hooks",
+            date: "December 2026",
+            featured: true,
+            desc: [
+                "Coding agents like Claude Code and Codex CLI already write a trace of every run. Agent Black Box reads that file and turns it into structured analytics: a call graph, cost broken down by cache tier, and six detectors for wasted work such as retry loops and edit thrash. There is no SDK to add, no vendor and no model calls.",
+                "Every report can be replayed byte-identical from its own event store, and CI checks that on every supported Python and both operating systems, so a finding is something anyone can re-derive rather than take on trust. The same detectors also run as a Claude Code hook that stops a retry loop while it is happening.",
+                "I checked it against 5,763 agent runs whose waste a published study had labelled. 82% of the turns it flags were waste by the study's own judge (89.5% for retry loops), from tool calls alone, and the whole set ran in under six seconds. It catches only part of the waste, and the README says so."
+            ],
+            url: "https://github.com/PujaSridhar/agent-blackbox"
+        },
+        {
             name: "FinSight",
             slug: "finsight",
             tagline: "A Mistral-7B model trained to read an earnings press release and return its key figures as JSON",
