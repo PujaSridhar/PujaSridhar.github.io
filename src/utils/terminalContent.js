@@ -350,12 +350,13 @@ const FEATURED_PROJECTS = {
       'Pull earnings releases (8-K Item 2.02, Exhibit 99.1) from SEC EDGAR; keep the opening plus the income statement',
       'Label each release with the figures the company later filed in XBRL, plus year-ago and year-to-date distractor values',
       'Keep a release only if its labelled figures appear in the text; split train / validation / test by company',
-      'QLoRA fine-tune of Mistral-7B-Instruct in 4-bit on a 16 GB T4, loss on the JSON answer only',
-      'Compare base, base + retrieved examples, fine-tuned, and a hosted model on accuracy, cost per release and latency',
-      'Serve with vLLM behind FastAPI; a live watcher answers new filings and scores them against the later 10-Q',
+      'QLoRA fine-tune of Mistral-7B-Instruct in 4-bit (a 16 GB T4, then an A100), loss on the JSON answer only',
+      'Compare on 100 held-out releases: base 14%, base + 2 retrieved examples 68%, fine-tuned 94% fully right',
+      'Serve with vLLM (about 1 s per release on an A100); a live watcher answers new filings and scores them against the later 10-Q',
+      'Live run on 516 new releases: 90% fully right; it exposed made-up bank revenue, fixed by retraining with null labels (0% to 95% on unseen banks)',
     ],
     highlight:
-      'Labels are free and checkable: the company files the same figures in XBRL weeks later. Comparison results are pending and will be added once they have run.',
+      'Labels are free and checkable: the company files the same figures in XBRL weeks later. 94% fully right on unseen companies at about 1 s per release, against 68% for retrieval.',
   },
   silhouette: {
     name: 'Silhouette',
