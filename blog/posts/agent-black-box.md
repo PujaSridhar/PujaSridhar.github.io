@@ -5,11 +5,14 @@ date: 2026-12-07
 tags: [agents, python, duckdb, observability]
 ---
 
+> *Beware of little expenses; a small leak will sink a great ship.*
+> Benjamin Franklin, 1758
+
 The finding I led my README with was wrong.
 
 My tool had caught a coding agent reading `game.py`, then reading it again and getting different contents, with no write in between. A stale read: the agent was working from a version of the file that no longer existed. It was exactly the kind of thing I'd built the tool to catch.
 
-But look at the actual calls. The agent read the file at `offset=95`, then at `offset=164`. It was paging through it. Two different parts of an unchanged file, and my tool had reported it as tampering.
+But look at the actual calls. The agent read the file at `offset=95`, then at `offset=164`. It was paging through it. Two different parts of an unchanged file, and my tool had reported it as tampering. The file was fine. The agent was just scrolling.
 
 That bug turned out to be the whole project in miniature. This post is about the tool, but mostly it's about the 51 times it was wrong, and what fixing them taught me.
 
@@ -44,9 +47,9 @@ The first version of each detector was a simple rule: repeated identical calls a
 - **17 of 17 "blind edits" were files the agent had created itself.** It wrote the file, then edited it without reading it. That's not blind. Writing a file counts as knowing what's in it.
 - **The stale read** was the paging through `game.py` above. Reads now compare the same *region* of a file, not just the same path.
 - **Seven unrelated shell failures collapsed into one "error cluster"**, all grouped under `Exit code <n>`. The first line of a failed shell result is a header, not the error, so the tool now looks past it.
-- **Four "stalls" were the agent waiting for a person to answer a question.** A tool that exists to wait for a human isn't stalling.
-- **Two "tool failures" were a person declining a call.** That's a decision, not an error.
-- **Files were reported as thrashed for three edits spread over six hours.** Thrash now means a burst, inside a sliding window.
+- **Four "stalls" were the agent waiting for a person to answer a question.** Waiting politely for a human isn't stalling.
+- **Two "tool failures" were a person declining a call.** That's a no, not a crash.
+- **Files were reported as thrashed for three edits spread over six hours.** That's not thrash, that's a normal day. Thrash now means a burst, inside a sliding window.
 
 The current detectors produce 198 findings on the same traces, and the 51 that disappeared were all wrong. Each fix has a regression test with the real case written into it, so the README's table of detectors has a column for what each one *deliberately doesn't* fire on. Every entry in that column started as one of these mistakes.
 
@@ -56,7 +59,7 @@ If I could tell my past self one thing about this project, it would be this: you
 
 Adding OpenAI Codex CLI support was meant to test the design: all the vendor-specific parsing lives behind one adapter, and the graph, cost engine and detectors shouldn't have to change. They didn't. Codex took one adapter file.
 
-But it immediately produced the same kind of mistake. On the Codex traces, 84 of 84 "blind edits" had a `sed -n '1,200p' <file>` right before them. Codex reads files through the shell instead of a file tool, and a shell read is still a read. Counting it dropped contradiction findings across both sets of traces from 92 to 14.
+But it immediately produced the same kind of mistake. On the Codex traces, 84 of 84 "blind edits" had a `sed -n '1,200p' <file>` right before them. Codex reads files through the shell instead of a file tool, like a sysadmin, and a shell read is still a read. Counting it dropped contradiction findings across both sets of traces from 92 to 14.
 
 ## Why I didn't just ask a model
 
@@ -114,5 +117,7 @@ It reads Claude Code and Codex CLI, ships Anthropic prices only (you can pass yo
 ## One thing I'd love from you
 
 Every rule in this tool got better because a real trace proved it wrong. If you run it on your own sessions and a finding looks wrong to you, I'd really like to see it. That's how the next fix will start.
+
+And while you're at it: what's the longest loop you've watched an agent get stuck in?
 
 **P.S.** It checks 5,763 runs without calling a single model. Turns out the cheapest way to find wasted tokens is to not spend any.
