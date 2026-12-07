@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { portfolioData } from '../../portfolio-data.js';
-import { getBootEntry, getCommandEntries, runnableCommand } from './terminalContent.js';
+import { buildBlogHtml, getBootEntry, getCommandEntries, runnableCommand } from './terminalContent.js';
 import { COMMAND_GROUPS } from '../constants/terminal.js';
 
 describe('getCommandEntries', () => {
@@ -78,5 +78,26 @@ describe('clickable commands', () => {
 
   it('escapes quotes in the command attribute', () => {
     expect(runnableCommand('say "hi"')).toContain('data-cmd="say &quot;hi&quot;"');
+  });
+});
+
+describe('blog command', () => {
+  it('links to the blog and its RSS feed', () => {
+    const [entry] = getCommandEntries('blog');
+    expect(entry.html).toContain('href="/blog/"');
+    expect(entry.html).toContain('href="/blog/rss.xml"');
+  });
+
+  it('lists each post with a link to its own page', () => {
+    const html = buildBlogHtml([
+      { slug: 'a', title: 'Post <A>', description: 'About A', date: '2026-12-10', readingMinutes: 4, path: '/blog/a/' },
+    ]);
+    expect(html).toContain('href="/blog/a/"');
+    expect(html).toContain('Post &lt;A&gt;');
+    expect(html).toContain('Dec 10, 2026');
+  });
+
+  it('says so when there are no posts yet', () => {
+    expect(buildBlogHtml([])).toContain('No posts yet');
   });
 });
