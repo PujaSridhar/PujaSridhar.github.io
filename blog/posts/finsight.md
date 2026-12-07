@@ -10,7 +10,7 @@ tags: [llm, fine-tuning, qlora, mistral, vllm, finance]
 
 According to my model, Seven Hills Realty Trust made $1,234,000,000 in revenue last quarter. Its net income was $1,234. Diluted earnings per share: $1.234.
 
-I know exactly where that number came from, because I put it there.
+I laughed when I saw it. Then I realised I knew exactly where that number came from, because I put it there.
 
 My instruction to the model explained units with an example: a table "in millions" showing 1,234 means 1234000000. The model read that sentence on every single release it ever saw. So on the day it met a release where it couldn't find a figure, it reached for the one number it was sure about.
 
