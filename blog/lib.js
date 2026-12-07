@@ -275,7 +275,7 @@ ${extra}
     <link rel="apple-touch-icon" href="/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
     ${themeBootScript()}
 ${assetTags(assets)}`;
 }
@@ -304,8 +304,8 @@ ${head}
       </div>
 
       <main id="gui-mode" class="blog-page w-full rounded-lg shadow-2xl shadow-stone-500/20 p-8 overflow-y-auto" tabindex="-1">
-        <div class="blog-prompt"><span class="prompt-live">Cogsworth@linux <a href="/" class="blog-crumb" title="Back to the site">~</a>/<a href="${BLOG_PATH}" class="blog-crumb">blog</a> %</span> <span class="command">${prompt}</span></div>
-${body}
+${prompt ? `        <div class="blog-prompt"><span class="prompt-live">Cogsworth@linux <a href="/" class="blog-crumb" title="Back to the site">~</a>/<a href="${BLOG_PATH}" class="blog-crumb">blog</a> %</span> <span class="command">${prompt}</span></div>
+` : ''}${body}
         <div id="gui-footer">&copy; ${new Date().getUTCFullYear()} ${AUTHOR}. All rights reserved. | <a href="${BLOG_PATH}rss.xml" class="link">RSS</a> | <a href="/" class="link">Back to the site</a></div>
       </main>
     </div>
@@ -336,7 +336,7 @@ export function renderIndexPage(posts, assets) {
       </li>`
         )
         .join('\n')
-    : `      <li class="blog-empty">total 0<br>No posts yet. The first one is on its way. <a class="link" href="${BLOG_PATH}rss.xml">Follow the RSS feed</a> to hear when it's up.</li>`;
+    : `      <li class="blog-empty">No posts yet. The first one is on its way. <a class="link" href="${BLOG_PATH}rss.xml">Follow the RSS feed</a> to hear when it's up.</li>`;
 
   return pageShell({
     head: headTags({
@@ -347,12 +347,11 @@ export function renderIndexPage(posts, assets) {
       type: 'website',
       assets,
     }),
-    prompt: 'ls -t posts/',
     body: `        <div class="gui-identity">
           <h1 class="gui-identity-name">Blog</h1>
           <p class="gui-identity-title">${escapeHtml(BLOG_DESCRIPTION)}</p>
         </div>
-        <ul class="blog-list">
+        <ul class="blog-list blog-reading">
 ${items}
         </ul>`,
   });
@@ -394,8 +393,8 @@ export function renderPostPage(post, assets) {
       extra,
       assets,
     }),
-    prompt: `cat ${escapeHtml(post.slug)}.md`,
-    body: `      <article class="blog-post">
+    body: `      <nav class="blog-crumbs"><a class="blog-crumb" href="/">Home</a> <span class="blog-muted">/</span> <a class="blog-crumb" href="${BLOG_PATH}">Blog</a></nav>
+      <article class="blog-post blog-reading">
         <header class="blog-post-header">
           <h1 class="blog-title gui-identity-name">${escapeHtml(post.title)}</h1>
           <div class="blog-item-meta"><time datetime="${post.date}">${formatDate(post.date)}</time>${updated} · ${post.readingMinutes} min read ${draftBadge(post)}</div>
@@ -405,7 +404,7 @@ export function renderPostPage(post, assets) {
 ${post.html}
         </div>
       </article>
-      <nav class="blog-post-nav"><a class="link" href="${BLOG_PATH}">cd ..</a> <span class="blog-muted">· all posts</span></nav>`,
+      <nav class="blog-post-nav"><a class="link" href="${BLOG_PATH}">&larr; All posts</a></nav>`,
   });
 }
 
@@ -421,7 +420,7 @@ export function renderNotFoundPage(assets) {
     <link rel="apple-touch-icon" href="/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
     ${themeBootScript()}
 ${assetTags(assets)}`;
 
