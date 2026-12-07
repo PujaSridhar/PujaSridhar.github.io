@@ -132,6 +132,11 @@ The terminal is designed to feel like a real shell, not a novelty widget:
 ├── src/utils/                   # terminalContent, terminalHelpers, themeUtils
 │   ├── terminalHelpers.test.js  # Unit tests (Vitest)
 │   └── terminalContent.test.js
+├── blog/
+│   ├── posts/                   # Blog posts, one Markdown file each
+│   ├── lib.js                   # Markdown → static pages, RSS feed, sitemap
+│   ├── vite-plugin.js           # Builds /blog/ and serves it in `npm run dev`
+│   └── blog.css                 # Styles for the blog pages
 ├── portfolio-data.js            # Portfolio content (used by UI and Pinecone indexer)
 ├── index-data.mjs               # One-time Pinecone indexing script
 ├── public/
@@ -180,6 +185,48 @@ npm run build      # production build
 npm test           # run Vitest unit tests
 npm run preview    # local preview of the production build
 ```
+
+---
+
+## Blog
+
+Posts live at [pujasridhar.github.io/blog](https://pujasridhar.github.io/blog/), with an RSS feed at [/blog/rss.xml](https://pujasridhar.github.io/blog/rss.xml). The terminal's `blog` command and the standard view's Blog tab list them.
+
+### Adding a post
+
+1. Create `blog/posts/<slug>.md`. The file name is the address: `agent-black-box.md` becomes `/blog/agent-black-box/`. Use lowercase words joined by dashes, and don't rename it once it's live, because shared links point to it.
+2. Start the file with its details:
+
+   ```markdown
+   ---
+   title: What 5,763 agent runs taught me about wasted tokens
+   description: One or two sentences. Shown in the post list, link previews and RSS.
+   date: 2026-12-08
+   tags: [agents, python]
+   image: /blog/images/agent-black-box.png   # optional link-preview picture
+   draft: true                               # optional; drafts stay off the live site
+   ---
+
+   The post, in Markdown.
+   ```
+
+3. Run `npm run dev` and open `http://localhost:5173/blog/<slug>/` to read it. Drafts show here with a DRAFT label.
+4. Remove `draft: true`, commit and push to `main`. The deploy builds the page.
+
+Images go in `public/blog/images/` and are linked as `![what it shows](/blog/images/file.png)`. `updated: YYYY-MM-DD` marks a revised post. A missing title, description or date stops the build with a message naming the file.
+
+`blog/posts/sample-post.md` is a draft that shows every field; copy it to start, then delete it.
+
+Each post is a plain HTML page made at build time, so LinkedIn, Hacker News, Reddit and Slack previews show the post's own title, description and image.
+
+### Cross-posting to dev.to and Hashnode
+
+The RSS feed carries each post in full (`content:encoded`) with absolute links and images, so both sites can import it:
+
+- **dev.to:** in Settings → Extensions, add `https://pujasridhar.github.io/blog/rss.xml` and tick "Mark the RSS source as canonical URL by default". New posts are pulled in from the feed; review each one there before publishing.
+- **Hashnode:** in the blog dashboard, Import → RSS Importer, give the feed URL and `content:encoded` as the tag holding the post body. Before publishing, set each post's canonical URL to its page on this site.
+
+The canonical URL tells search engines this site is the original, so the copies don't compete with it.
 
 ---
 

@@ -2,6 +2,7 @@ import { portfolioData } from '../../portfolio-data.js';
 import { CALENDLY_URL, COMMAND_GROUPS, COMMAND_MANUALS, COMMAND_NAMES, EMAIL_HREF, RESUME_URL, THEMES } from '../constants/terminal.js';
 import { formatBreaks, makeOutputEntry } from './terminalHelpers.js';
 import { OWN_MODEL_ID } from './cogsworthLocal.js';
+import { blogPosts } from 'virtual:blog-index';
 
 // A command name the visitor can click or tap to run, as if they had typed it.
 // It looks like any other command name; App.jsx handles the click via data-cmd.
@@ -484,6 +485,41 @@ const OTHER_PROJECTS = {
 
 const ALL_PROJECTS = { ...FEATURED_PROJECTS, ...OTHER_PROJECTS };
 
+function escapeText(value) {
+  return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function formatPostDate(date) {
+  return new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
+export function buildBlogHtml(posts = blogPosts) {
+  const header =
+    `<div class="skills-category-title">Blog</div>` +
+    `<a href="/blog/" class="link">pujasridhar.github.io/blog</a> · <a href="/blog/rss.xml" class="link">RSS</a><br><br>`;
+
+  if (!posts.length) {
+    return `${header}total 0<br>No posts yet. The first one is on its way.`;
+  }
+
+  const items = posts
+    .map(
+      (post) =>
+        `<span class="command">${formatPostDate(post.date)}</span> · ${post.readingMinutes} min` +
+        (post.draft ? ' · <i>draft, local only</i>' : '') +
+        `<br><a href="${post.path}" class="link">${escapeText(post.title)}</a><br>` +
+        `${escapeText(post.description)}`
+    )
+    .join('<br><br>');
+
+  return `${header}total ${posts.length}<br><br>${items}`;
+}
+
 function buildProjectsHtml() {
   const featured = Object.entries(FEATURED_PROJECTS)
     .map(([key, project]) => `<span class="command">projects ${key}</span><br>${project.tagline}`)
@@ -834,6 +870,8 @@ export function getCommandEntries(command) {
       return [makeOutputEntry(buildExperienceHtml())];
     case 'projects':
       return [makeOutputEntry(buildProjectsHtml())];
+    case 'blog':
+      return [makeOutputEntry(buildBlogHtml())];
     case 'skills':
       return [makeOutputEntry(buildSkillsHtml())];
     case 'languages':

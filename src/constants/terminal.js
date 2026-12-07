@@ -184,6 +184,7 @@ export const COMMAND_NAMES = [
   'experience',
   'projects',
   ...portfolioData.projects.map((project) => `projects ${project.slug}`),
+  'blog',
   'skills',
   'languages',
   'certifications',
@@ -207,7 +208,7 @@ export const COMMAND_GROUPS = [
   },
   {
     title: 'Portfolio',
-    commands: ['about', 'experience', 'education', 'projects', 'hackathons', 'skills', 'languages', 'certifications', 'talks', 'leadership'],
+    commands: ['about', 'experience', 'education', 'projects', 'blog', 'hackathons', 'skills', 'languages', 'certifications', 'talks', 'leadership'],
   },
   {
     title: 'Systems demos',
@@ -363,6 +364,11 @@ export const COMMAND_MANUALS = {
     summary: 'Show leadership roles.',
     usage: 'leadership',
     description: 'Lists organizations, roles, and measurable leadership contributions.',
+  },
+  blog: {
+    summary: 'List blog posts.',
+    usage: 'blog',
+    description: 'Lists posts newest first with dates and one-line summaries. Each title opens the post; the full blog lives at /blog/ with an RSS feed at /blog/rss.xml.',
   },
   resume: {
     summary: 'Open the latest resume.',

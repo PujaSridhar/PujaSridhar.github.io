@@ -1,8 +1,9 @@
 import { portfolioData } from '../../portfolio-data.js';
 import { CALENDLY_URL, EMAIL_HREF } from '../constants/terminal.js';
 import { formatBreaks } from '../utils/terminalHelpers.js';
+import { blogPosts } from 'virtual:blog-index';
 
-const PRIMARY_TABS = ['About', 'Experience', 'Projects', 'Hackathons', 'Skills', 'Contact'];
+const PRIMARY_TABS = ['About', 'Experience', 'Projects', 'Blog', 'Hackathons', 'Skills', 'Contact'];
 const SECONDARY_TABS = ['Education', 'Languages', 'Leadership', 'Certifications', 'Talks'];
 
 export function GuiView({ activeTab, onTabChange, footerHtml }) {
@@ -191,6 +192,32 @@ export function GuiView({ activeTab, onTabChange, footerHtml }) {
                 <span> - {certification.issuer}</span>
               </div>
             ))}
+          </div>
+        )}
+
+        {activeTab === 'Blog' && (
+          <div className="tab-content active">
+            <div className="gui-item">
+              <a href="/blog/" className="link">All posts</a> · <a href="/blog/rss.xml" className="link">RSS</a>
+            </div>
+            {blogPosts.length === 0 ? (
+              <p>No posts yet. The first one is on its way.</p>
+            ) : (
+              blogPosts.map((post, i) => (
+                <div key={post.slug} className={`gui-item gui-item-ruled ${i === 0 ? 'gui-item-first' : ''}`}>
+                  <div style={{ opacity: 0.65, fontSize: '0.85em', marginBottom: '0.25rem' }}>
+                    {new Date(`${post.date}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' })}
+                    {' · '}
+                    {post.readingMinutes} min read
+                    {post.draft ? ' · draft, local only' : ''}
+                  </div>
+                  <div className="gui-item-title">
+                    <a href={post.path} className="link">{post.title}</a>
+                  </div>
+                  <p style={{ marginBottom: '0.5rem' }}>{post.description}</p>
+                </div>
+              ))
+            )}
           </div>
         )}
 
