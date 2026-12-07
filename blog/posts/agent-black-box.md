@@ -14,7 +14,7 @@ My tool had caught a coding agent reading `game.py`, then reading it again and g
 
 But look at the actual calls. The agent read the file at `offset=95`, then at `offset=164`. It was paging through it. Two different parts of an unchanged file, and my tool had reported it as tampering. The file was fine. The agent was just scrolling.
 
-It wasn't the only one. The first version got 51 findings wrong, and most of this post is about those.
+Which made me wonder: if this one was wrong, how many others were? Quite a few, it turned out. The first version got 51 findings wrong, and most of this post is about those.
 
 ## What it is
 
