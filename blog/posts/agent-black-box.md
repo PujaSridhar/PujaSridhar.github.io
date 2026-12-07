@@ -15,7 +15,9 @@ That bug turned out to be the whole project in miniature. This post is about the
 
 ## What it is
 
-[Agent Black Box](https://github.com/PujaSridhar/agent-blackbox) reads the trace file that Claude Code and Codex CLI already write for every run, and tells you what the run did, what it cost, and where it wasted work. No SDK, no vendor, no model calls. Here's part of a report on one long Claude Code session:
+Last month I built [Graveyard Shift](https://github.com/PujaSridhar/Graveyard-Shift) to notice when an agent dies. This time I wanted to know what it was wasting while it was still alive.
+
+Claude Code and Codex CLI write down everything they do in a trace file. Nobody reads it, because it's thousands of lines of JSON, so the waste just sits there. [Agent Black Box](https://github.com/PujaSridhar/agent-blackbox) reads it for you: a flight recorder for coding agents. It tells you what the run did, what it cost, and where it wasted work. No SDK, no vendor, no model calls. Here's part of a report on one long Claude Code session:
 
 ```
 AGENT BLACK BOX   1919 events from session.jsonl
@@ -112,3 +114,5 @@ It reads Claude Code and Codex CLI, ships Anthropic prices only (you can pass yo
 ## One thing I'd love from you
 
 Every rule in this tool got better because a real trace proved it wrong. If you run it on your own sessions and a finding looks wrong to you, I'd really like to see it. That's how the next fix will start.
+
+**P.S.** It checks 5,763 runs without calling a single model. Turns out the cheapest way to find wasted tokens is to not spend any.
