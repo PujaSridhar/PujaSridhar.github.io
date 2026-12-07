@@ -126,17 +126,19 @@ The terminal is designed to feel like a real shell, not a novelty widget:
 ├── api/chat.js                  # Vercel serverless chat endpoint (RAG pipeline)
 ├── src/App.jsx                  # Main app — terminal state, input handling, routing
 ├── src/main.jsx                 # React + Vite entry point
-├── src/components/              # TerminalEntry, GuiView, SocialIcons, AllocDemo, ShellDemo, ThreadDemo
-├── src/constants/terminal.js    # Command registry, manuals, theme definitions
+├── src/components/              # TerminalEntry, GuiView, SiteHeader, SocialIcons, AllocDemo, ShellDemo, ThreadDemo
+├── src/constants/terminal.js    # Command registry and manuals
+├── src/constants/themes.js      # Colour themes (shared with the blog's build)
+├── src/blog/page.jsx            # Script on every blog page: shared header, background, theme toggle
 ├── src/hooks/                   # useIpWeather, useAudio, useAnimatedNetwork
-├── src/utils/                   # terminalContent, terminalHelpers, themeUtils
+├── src/utils/                   # terminalContent, terminalHelpers, themeUtils, siteSession
 │   ├── terminalHelpers.test.js  # Unit tests (Vitest)
 │   └── terminalContent.test.js
 ├── blog/
 │   ├── posts/                   # Blog posts, one Markdown file each
-│   ├── lib.js                   # Markdown → static pages, RSS feed, sitemap
+│   ├── lib.js                   # Markdown → static pages, RSS feed, sitemap, 404 page
 │   ├── vite-plugin.js           # Builds /blog/ and serves it in `npm run dev`
-│   └── blog.css                 # Styles for the blog pages
+│   └── blog.css                 # Blog-only styles, on top of the site's style.css
 ├── portfolio-data.js            # Portfolio content (used by UI and Pinecone indexer)
 ├── index-data.mjs               # One-time Pinecone indexing script
 ├── public/
@@ -191,6 +193,8 @@ npm run preview    # local preview of the production build
 ## Blog
 
 Posts live at [pujasridhar.github.io/blog](https://pujasridhar.github.io/blog/), with an RSS feed at [/blog/rss.xml](https://pujasridhar.github.io/blog/rss.xml). The terminal's `blog` command and the standard view's Blog tab list them.
+
+The blog pages share the site's header, background and colour themes: a theme or light/dark mode picked on the site carries over, and going back to the site picks up the terminal where the visitor left it.
 
 ### Adding a post
 

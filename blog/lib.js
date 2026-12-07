@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { Marked } from 'marked';
+import { DEFAULT_THEME, THEMES } from '../src/constants/themes.js';
 
 export const SITE_URL = 'https://pujasridhar.github.io';
 export const BLOG_PATH = '/blog/';
@@ -224,7 +225,31 @@ export function formatDate(date) {
   });
 }
 
-function headTags({ title, description, url, image, type, extra = '' }) {
+// Runs in <head> before anything is drawn: applies the colour theme and
+// light/dark choice the visitor picked on the site, so a page never flashes
+// the default colours first. Used by the blog pages and by index.html.
+export const THEME_BOOT_MARKER = 'data-theme-boot';
+
+export function themeBootScript() {
+  const themes = Object.fromEntries(
+    Object.entries(THEMES).map(([key, theme]) => [key, { light: theme.light, dark: theme.dark }])
+  );
+  return `<script ${THEME_BOOT_MARKER}>(function(){try{var T=${JSON.stringify(themes).replace(/</g, '\\u003c')},s=localStorage,t=T[s.getItem('cogsworth-theme')]||T[${JSON.stringify(DEFAULT_THEME)}],d=s.getItem('darkMode')==='true',v=d?t.dark:t.light,r=document.documentElement;for(var k in v)r.style.setProperty(k,v[k]);if(d)r.classList.add('dark')}catch(e){}})();</script>`;
+}
+
+// The JS and CSS the build made for the blog pages (see vite-plugin.js).
+// With none (tests), the pages are still complete, readable HTML.
+const NO_ASSETS = { scripts: [], styles: [], preloads: [] };
+
+function assetTags(assets = NO_ASSETS) {
+  return [
+    ...(assets.styles || []).map((href) => `    <link rel="stylesheet" crossorigin href="${escapeHtml(href)}">`),
+    ...(assets.preloads || []).map((href) => `    <link rel="modulepreload" crossorigin href="${escapeHtml(href)}">`),
+    ...(assets.scripts || []).map((src) => `    <script type="module" crossorigin src="${escapeHtml(src)}"></script>`),
+  ].join('\n');
+}
+
+function headTags({ title, description, url, image, type, extra = '', assets }) {
   return `    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${escapeHtml(title)}</title>
@@ -247,41 +272,43 @@ ${extra}
     <meta name="twitter:image" content="${escapeHtml(image)}">
 
     <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="${BLOG_PATH}blog.css">
-    <script>
-      // Follow the light/dark choice the visitor made on the main site.
-      try {
-        var stored = localStorage.getItem('darkMode');
-        var dark = stored === null ? matchMedia('(prefers-color-scheme: dark)').matches : stored === 'true';
-        document.documentElement.classList.toggle('dark', dark);
-      } catch (e) {}
-    </script>`;
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet">
+    ${themeBootScript()}
+${assetTags(assets)}`;
 }
 
+// The same frame as the main site: the moving network and scanlines behind,
+// the header with name, clock, weather and icons (drawn by src/blog/page.jsx),
+// and one card that scrolls, like the standard view's.
 function pageShell({ head, prompt, body }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 ${head}
 </head>
-<body>
-  <div class="blog-window">
-    <header class="blog-bar">
-      <a class="blog-home" href="/">~/puja</a>
-      <nav>
-        <a href="${BLOG_PATH}">blog</a>
-        <a href="${BLOG_PATH}rss.xml">rss</a>
-        <a href="/">terminal</a>
-      </nav>
-    </header>
-    <div class="blog-prompt"><span class="blog-user">puja@cogsworth</span>:<span class="blog-dir">~/blog</span>$ ${prompt}</div>
+<body class="p-4 md:p-8 blog-body">
+  <canvas id="network-canvas" aria-hidden="true"></canvas>
+  <div id="scanlines"></div>
+
+  <div id="root">
+    <div class="terminal-container w-full max-w-4xl mx-auto">
+      <div id="blog-header">
+        <div id="contact-icons-wrapper">
+          <div id="contact-icons-container">
+            <div id="status-bar" class="flex items-center gap-4 ml-4"><a id="site-name" class="blog-fallback-home" href="/">Puja Sridhar</a></div>
+          </div>
+        </div>
+      </div>
+
+      <main id="gui-mode" class="blog-page w-full rounded-lg shadow-2xl shadow-stone-500/20 p-8 overflow-y-auto" tabindex="-1">
+        <div class="blog-prompt"><span class="prompt-live">Cogsworth@linux <a href="/" class="blog-crumb" title="Back to the site">~</a>/<a href="${BLOG_PATH}" class="blog-crumb">blog</a> %</span> <span class="command">${prompt}</span></div>
 ${body}
-    <footer class="blog-footer">
-      &copy; ${new Date().getUTCFullYear()} ${AUTHOR} · <a href="/">back to the terminal</a> · <a href="${BLOG_PATH}rss.xml">RSS</a>
-    </footer>
+        <div id="gui-footer">&copy; ${new Date().getUTCFullYear()} ${AUTHOR}. All rights reserved. | <a href="${BLOG_PATH}rss.xml" class="link">RSS</a> | <a href="/" class="link">Back to the site</a></div>
+      </main>
+    </div>
   </div>
 </body>
 </html>
@@ -297,19 +324,19 @@ function draftBadge(post) {
   return post.draft ? '<span class="blog-draft">draft · only shown in npm run dev</span>' : '';
 }
 
-export function renderIndexPage(posts) {
+export function renderIndexPage(posts, assets) {
   const items = posts.length
     ? posts
         .map(
           (post) => `      <li class="blog-item">
         <div class="blog-item-meta"><time datetime="${post.date}">${formatDate(post.date)}</time> · ${post.readingMinutes} min read ${draftBadge(post)}</div>
-        <a class="blog-item-title" href="${post.path}">${escapeHtml(post.title)}</a>
+        <a class="blog-item-title link" href="${post.path}">${escapeHtml(post.title)}</a>
         <p class="blog-item-desc">${escapeHtml(post.description)}</p>
         ${tagList(post.tags)}
       </li>`
         )
         .join('\n')
-    : `      <li class="blog-empty">total 0<br>No posts yet. The first one is on its way.</li>`;
+    : `      <li class="blog-empty">total 0<br>No posts yet. The first one is on its way. <a class="link" href="${BLOG_PATH}rss.xml">Follow the RSS feed</a> to hear when it's up.</li>`;
 
   return pageShell({
     head: headTags({
@@ -318,19 +345,20 @@ export function renderIndexPage(posts) {
       url: `${SITE_URL}${BLOG_PATH}`,
       image: DEFAULT_IMAGE,
       type: 'website',
+      assets,
     }),
     prompt: 'ls -t posts/',
-    body: `    <main class="blog-main">
-      <h1 class="blog-title">Blog</h1>
-      <p class="blog-lede">${escapeHtml(BLOG_DESCRIPTION)}</p>
-      <ul class="blog-list">
+    body: `        <div class="gui-identity">
+          <h1 class="gui-identity-name">Blog</h1>
+          <p class="gui-identity-title">${escapeHtml(BLOG_DESCRIPTION)}</p>
+        </div>
+        <ul class="blog-list">
 ${items}
-      </ul>
-    </main>`,
+        </ul>`,
   });
 }
 
-export function renderPostPage(post) {
+export function renderPostPage(post, assets) {
   const published = `${post.date}T00:00:00Z`;
   const extra = [
     `    <meta property="article:published_time" content="${published}">`,
@@ -364,12 +392,12 @@ export function renderPostPage(post) {
       image: post.image,
       type: 'article',
       extra,
+      assets,
     }),
     prompt: `cat ${escapeHtml(post.slug)}.md`,
-    body: `    <main class="blog-main">
-      <article class="blog-post">
+    body: `      <article class="blog-post">
         <header class="blog-post-header">
-          <h1 class="blog-title">${escapeHtml(post.title)}</h1>
+          <h1 class="blog-title gui-identity-name">${escapeHtml(post.title)}</h1>
           <div class="blog-item-meta"><time datetime="${post.date}">${formatDate(post.date)}</time>${updated} · ${post.readingMinutes} min read ${draftBadge(post)}</div>
           ${tagList(post.tags)}
         </header>
@@ -377,8 +405,38 @@ export function renderPostPage(post) {
 ${post.html}
         </div>
       </article>
-      <nav class="blog-post-nav"><a href="${BLOG_PATH}">cd ..</a> <span class="blog-muted">· all posts</span></nav>
-    </main>`,
+      <nav class="blog-post-nav"><a class="link" href="${BLOG_PATH}">cd ..</a> <span class="blog-muted">· all posts</span></nav>`,
+  });
+}
+
+// The page GitHub Pages shows for any address that doesn't exist, in the
+// same frame and theme as everything else.
+export function renderNotFoundPage(assets) {
+  const head = `    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found — Puja Sridhar</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#5A6050">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet">
+    ${themeBootScript()}
+${assetTags(assets)}`;
+
+  return pageShell({
+    head,
+    prompt: `cd <span id="missing-path"></span>`,
+    body: `        <div class="gui-identity">
+          <h1 class="gui-identity-name">Page not found</h1>
+          <p class="gui-identity-title"><span class="error">cd: no such file or directory.</span> The link may be old or mistyped.</p>
+        </div>
+        <ul class="blog-list blog-not-found">
+          <li><a class="link" href="/">cd ~</a> <span class="blog-muted">· back to the terminal</span></li>
+          <li><a class="link" href="${BLOG_PATH}">cd ~/blog</a> <span class="blog-muted">· all posts</span></li>
+        </ul>
+        <script>(function(){var p=location.pathname;try{p=decodeURI(p)}catch(e){}document.getElementById('missing-path').textContent=p})();</script>`,
   });
 }
 
@@ -450,15 +508,16 @@ ${urls
 }
 
 // Every file the blog adds to the site, keyed by its path under dist/.
-export function buildBlogFiles(posts, css) {
+// `assets` are the built script and stylesheets each page loads.
+export function buildBlogFiles(posts, assets = NO_ASSETS) {
   const files = {
-    'blog/index.html': renderIndexPage(posts),
+    'blog/index.html': renderIndexPage(posts, assets),
     'blog/rss.xml': renderRss(posts),
-    'blog/blog.css': css,
     'sitemap.xml': renderSitemap(posts),
+    '404.html': renderNotFoundPage(assets),
   };
   for (const post of posts) {
-    files[`blog/${post.slug}/index.html`] = renderPostPage(post);
+    files[`blog/${post.slug}/index.html`] = renderPostPage(post, assets);
   }
   return files;
 }

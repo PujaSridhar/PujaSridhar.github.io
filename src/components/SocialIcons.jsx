@@ -1,6 +1,6 @@
-import { EMAIL_HREF, RESUME_URL } from '../constants/terminal.js';
+import { EMAIL_HREF, RESUME_URL } from '../constants/links.js';
 
-export function SocialIcons({ darkMode, onToggleTheme, onToggleView, terminalMode, highlightToggle }) {
+export function SocialIcons({ darkMode, onToggleTheme, onToggleView, terminalMode, highlightToggle, viewTitle }) {
   return (
     <div id="contact-icons">
       <button type="button" id="theme-toggle-button" className="icon-button" title="Toggle Theme" onClick={onToggleTheme}>
@@ -72,7 +72,8 @@ export function SocialIcons({ darkMode, onToggleTheme, onToggleView, terminalMod
         type="button"
         id="gui-toggle-button"
         className={`icon-button ${highlightToggle ? 'icon-button-hint' : ''}`}
-        title={terminalMode ? 'Switch to Standard View' : 'Switch to Terminal View'}
+        title={viewTitle || (terminalMode ? 'Switch to Standard View' : 'Switch to Terminal View')}
+        aria-label={viewTitle || (terminalMode ? 'Switch to Standard View' : 'Switch to Terminal View')}
         onClick={onToggleView}
       >
         <svg

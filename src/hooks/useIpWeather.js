@@ -1,9 +1,38 @@
 import { useEffect, useState } from 'react';
 
+// Remember the reading for a while in this tab, so moving between the site and
+// the blog doesn't flash "--°F" or look the weather up again on every page.
+const CACHE_KEY = 'cogsworth-weather';
+const CACHE_MS = 30 * 60 * 1000;
+
+function readCachedWeather() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null');
+    if (cached && Date.now() - cached.at < CACHE_MS && typeof cached.text === 'string') {
+      return cached.text;
+    }
+  } catch {
+    // sessionStorage can be unavailable (private mode, blocked storage).
+  }
+  return null;
+}
+
+function cacheWeather(text) {
+  try {
+    sessionStorage.setItem(CACHE_KEY, JSON.stringify({ text, at: Date.now() }));
+  } catch {
+    // Ignore: the cache is only a nicety.
+  }
+}
+
 export function useIpWeather() {
-  const [weatherText, setWeatherText] = useState('--°F');
+  const [weatherText, setWeatherText] = useState(() => readCachedWeather() || '--°F');
 
   useEffect(() => {
+    if (readCachedWeather()) {
+      return undefined;
+    }
+
     let cancelled = false;
 
     const loadWeather = async () => {
@@ -57,7 +86,9 @@ export function useIpWeather() {
         }
 
         if (!cancelled) {
-          setWeatherText(`${Math.round(temperature)}°F`);
+          const text = `${Math.round(temperature)}°F`;
+          cacheWeather(text);
+          setWeatherText(text);
         }
       } catch {
         if (!cancelled) {
