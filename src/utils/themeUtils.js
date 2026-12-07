@@ -1,4 +1,4 @@
-import { DEFAULT_THEME, THEMES } from '../constants/terminal.js';
+import { DEFAULT_THEME, THEMES } from '../constants/themes.js';
 
 export function applyTheme(themeKey, darkMode) {
   const theme = THEMES[themeKey];

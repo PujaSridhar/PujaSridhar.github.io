@@ -2,11 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { COMMAND_NAMES, PROMPT_TEXT, RESUME_URL, THEMES } from './constants/terminal.js';
 import { portfolioData } from '../portfolio-data.js';
 import { GuiView } from './components/GuiView.jsx';
-import { SocialIcons } from './components/SocialIcons.jsx';
+import { SiteHeader } from './components/SiteHeader.jsx';
 import { TerminalEntry } from './components/TerminalEntry.jsx';
 import { useAnimatedNetwork } from './hooks/useAnimatedNetwork.js';
 import { useAudio } from './hooks/useAudio.js';
-import { useIpWeather } from './hooks/useIpWeather.js';
 import {
   getBootEntry,
   buildDiagnosticsHtml,
@@ -17,6 +16,7 @@ import {
 } from './utils/terminalContent.js';
 import { getFollowScrollTop, makeCommandEntry, makeComponentEntry, makeOutputEntry, parseMarkdown } from './utils/terminalHelpers.js';
 import { applyTheme, getSavedTheme } from './utils/themeUtils.js';
+import { saveSiteSession, takeSiteSessionToRestore } from './utils/siteSession.js';
 import { OWN_MODEL_DOWNLOAD, OWN_MODEL_ID, browserDownloadContext, describeDownload, engineFallbackAnswer, loadOwnModel, shouldWarnBeforeDownload } from './utils/cogsworthLocal.js';
 
 function getSharedPrefix(matches) {
@@ -47,27 +47,30 @@ function isCoarsePointer() {
 }
 
 export default function App() {
-  const [terminalHistory, setTerminalHistory] = useState(() => [getBootEntry()]);
-  const [commandHistory, setCommandHistory] = useState([]);
+  // Coming back from the blog (or any page) with the back button picks up the
+  // terminal where the visitor left it instead of rebooting.
+  const [restored] = useState(() => takeSiteSessionToRestore());
+  const [terminalHistory, setTerminalHistory] = useState(() => restored?.history ?? [getBootEntry()]);
+  const [commandHistory, setCommandHistory] = useState(() => restored?.commandHistory ?? []);
   const [historyIndex, setHistoryIndex] = useState(-1);
   const [inputValue, setInputValue] = useState('');
-  const [clock, setClock] = useState(() => new Date().toLocaleTimeString());
   const [darkMode, setDarkMode] = useState(() => localStorage.getItem('darkMode') === 'true');
   const [currentTheme, setCurrentTheme] = useState(() => getSavedTheme());
-  const [terminalMode, setTerminalMode] = useState(true);
-  const [activeTab, setActiveTab] = useState('About');
+  const [terminalMode, setTerminalMode] = useState(() => restored?.terminalMode ?? true);
+  const [activeTab, setActiveTab] = useState(() => restored?.activeTab ?? 'About');
   const [showGuiHint, setShowGuiHint] = useState(() => localStorage.getItem('guiHintSeen') !== 'true');
   const terminalRef = useRef(null);
   const followOutputRef = useRef(true);
+  const restoringScrollRef = useRef(Boolean(restored));
   const inputRef = useRef(null);
   const canvasRef = useRef(null);
-  const conversationHistoryRef = useRef([]);
+  const conversationHistoryRef = useRef(Array.isArray(restored?.conversation) ? restored.conversation : []);
+  const sessionStateRef = useRef(null);
   const activeRequestRef = useRef(null);
   // Puja's own fine-tuned model, once a visitor opts in with "cogsworth --model on".
   const ownModelRef = useRef(null);
   const sessionStartedAtRef = useRef(Date.now());
   const currentYear = new Date().getFullYear();
-  const weatherText = useIpWeather();
   const { initAudio, playSound, playTypingSound } = useAudio();
 
   const footerHtml = `&copy; ${currentYear} Puja Sridhar. All rights reserved. | <a href="${RESUME_URL}" class="link">View Resume</a>`;
@@ -83,14 +86,6 @@ export default function App() {
   useEffect(() => {
     applyTheme(currentTheme, darkMode);
   }, [currentTheme, darkMode]);
-
-  useEffect(() => {
-    const intervalId = window.setInterval(() => {
-      setClock(new Date().toLocaleTimeString());
-    }, 1000);
-
-    return () => window.clearInterval(intervalId);
-  }, []);
 
   useEffect(() => {
     if (terminalMode) {
@@ -111,7 +106,7 @@ export default function App() {
   // afterwards (a WASM demo finishing its load, a streamed Cogsworth answer),
   // until the visitor scrolls the terminal themselves.
   useEffect(() => {
-    followOutputRef.current = true;
+    followOutputRef.current = !restoringScrollRef.current;
   }, [terminalHistory.length]);
 
   useEffect(() => {
@@ -162,6 +157,35 @@ export default function App() {
       terminal.removeEventListener('pointerdown', stopFollowingOnPress);
     };
   }, [terminalHistory, terminalMode]);
+
+  // Put the visitor back where they had scrolled to before they left.
+  useEffect(() => {
+    if (!restored) return;
+    followOutputRef.current = false;
+    if (restored.terminalMode !== false && terminalRef.current) {
+      terminalRef.current.scrollTop = restored.terminalScroll ?? terminalRef.current.scrollHeight;
+    } else {
+      const gui = document.getElementById('gui-mode');
+      if (gui) gui.scrollTop = restored.guiScroll ?? 0;
+    }
+    restoringScrollRef.current = false;
+  }, [restored]);
+
+  sessionStateRef.current = { history: terminalHistory, commandHistory, terminalMode, activeTab };
+
+  // Save the page as it stands when the visitor leaves, so it can be resumed.
+  useEffect(() => {
+    const save = () => {
+      saveSiteSession({
+        ...sessionStateRef.current,
+        conversation: conversationHistoryRef.current,
+        terminalScroll: terminalRef.current?.scrollTop,
+        guiScroll: document.getElementById('gui-mode')?.scrollTop,
+      });
+    };
+    window.addEventListener('pagehide', save);
+    return () => window.removeEventListener('pagehide', save);
+  }, []);
 
   useEffect(() => {
     const handleWindowKeyDown = (event) => {
@@ -748,32 +772,17 @@ export default function App() {
       <div id="scanlines"></div>
 
       <div className="terminal-container w-full max-w-4xl mx-auto">
-        <div id="contact-icons-wrapper">
-          <div id="contact-icons-container">
-              <div id="status-bar" className="flex items-center gap-4 ml-4">
-                <span id="site-name">Puja Sridhar</span>
-                <div id="clock">{clock}</div>
-                <div id="weather-display" className="flex items-center gap-2" title="Your Local Weather">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M7 17a4 4 0 1 1 0-8 5 5 0 0 1 10 0 4 4 0 1 1 0 8H7z" />
-                </svg>
-                  <span id="weather-text">{weatherText}</span>
-                </div>
-              </div>
-
-            <SocialIcons
-              darkMode={darkMode}
-              onToggleTheme={() => setDarkMode((current) => !current)}
-              onToggleView={() => {
-                setTerminalMode((current) => !current);
-                setShowGuiHint(false);
-                localStorage.setItem('guiHintSeen', 'true');
-              }}
-              terminalMode={terminalMode}
-              highlightToggle={showGuiHint}
-            />
-          </div>
-        </div>
+        <SiteHeader
+          darkMode={darkMode}
+          onToggleTheme={() => setDarkMode((current) => !current)}
+          onToggleView={() => {
+            setTerminalMode((current) => !current);
+            setShowGuiHint(false);
+            localStorage.setItem('guiHintSeen', 'true');
+          }}
+          terminalMode={terminalMode}
+          highlightToggle={showGuiHint}
+        />
 
         {terminalMode ? (
           <div
