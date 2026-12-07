@@ -129,9 +129,20 @@ describe('buildBlogFiles', () => {
     expect(page).toContain('class="terminal-container w-full max-w-4xl mx-auto"');
     expect(page).toContain('<div id="blog-header">');
     expect(page).toContain('<main id="gui-mode" class="blog-page w-full rounded-lg shadow-2xl shadow-stone-500/20 p-8');
-    expect(page).toContain('Cogsworth@linux <a href="/"');
     expect(page).toContain('<div id="gui-footer">');
     expect(page).toContain('data-theme-boot');
+  });
+
+  it('shows posts in a reading layout, without the terminal prompt', () => {
+    const files = buildBlogFiles([parsePost('p.md', POST)]);
+    const page = files['blog/p/index.html'];
+    expect(page).not.toContain('Cogsworth@linux');
+    expect(page).toContain('<article class="blog-post blog-reading">');
+    expect(page).toContain('<nav class="blog-crumbs">');
+    expect(page).toContain('&larr; All posts');
+    expect(page).toContain('family=Source+Serif+4');
+    expect(files['blog/index.html']).not.toContain('Cogsworth@linux');
+    expect(files['blog/index.html']).toContain('<ul class="blog-list blog-reading">');
   });
 
   it('links the built script and stylesheets, site styles first', () => {

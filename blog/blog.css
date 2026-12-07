@@ -65,6 +65,41 @@
   font-size: 0.85rem;
 }
 
+/* Reading layout: post text and the post list use a book font and a
+   comfortable line length, so a long post reads like a blog, not a
+   terminal. Titles, headings, tags, dates and code keep the site's
+   typewriter font so it still feels like the same site. */
+.blog-reading {
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-reading h1,
+.blog-reading h2,
+.blog-reading h3,
+.blog-reading h4,
+.blog-reading .blog-item-meta,
+.blog-reading .blog-item-title,
+.blog-reading .blog-tags,
+.blog-reading pre,
+.blog-reading code {
+  font-family: 'Courier Prime', monospace;
+}
+
+.blog-crumbs {
+  max-width: 42rem;
+  margin: 0 auto 1.5rem;
+  font-size: 0.9rem;
+}
+
+.blog-post-nav {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* Post list */
 .blog-list {
   list-style: none;
@@ -322,6 +357,7 @@
 @media print {
   #blog-header,
   .blog-prompt,
+  .blog-crumbs,
   .blog-post-nav,
   .blog-prose .anchor {
     display: none !important;
