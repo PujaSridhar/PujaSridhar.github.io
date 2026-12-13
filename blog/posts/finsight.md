@@ -1,7 +1,7 @@
 ---
 title: I gave my model an example number. It started reporting it as revenue.
 description: FinSight fine-tunes Mistral-7B to read a company's earnings press release and return four figures as JSON in about a second. It beat prompting and retrieval on held-out releases. Then I ran it on two days of real filings and it told me a REIT made $1,234,000,000.
-date: 2026-12-14
+date: 2026-12-13
 tags: [llm, fine-tuning, qlora, mistral, vllm, finance]
 ---
 
