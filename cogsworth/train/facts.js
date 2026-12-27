@@ -30,6 +30,34 @@ export const PROJECT_FACTS = {
     detail: 'An exact solver checks every candidate outfit (158 µs each), a CP-SAT planner picks a week of outfits from one shared wardrobe, and every line of explanation comes from a rule that fired, not from generated text.',
     status: 'The rule weights were set by hand, so Puja built an eval harness to fit them, with a fitter that only writes new weights when they beat the hand-set ones on held-out outfits. Next are real expert labels (none yet) and garment segmentation with a Mask2Former model on Fashionpedia that is written but not yet trained.',
   },
+  'patch-race': {
+    what: 'Patch Race hands one failing test suite to several model lanes at the same time, applies each fix in its own sandbox copy of the project, and the first lane your real tests prove wins.',
+    problem: 'A red test blocks a merge, and a coding assistant usually answers it with a suggestion you still have to check. Patch Race changes what comes back: a patch that has already passed your tests.',
+    how: 'Each lane tries a different approach (smallest change, root cause, edge cases, clean rewrite). It can\'t cheat: edits to test files or to paths that leave the project, and edits quoting code that isn\'t in the file, are all rejected. A lane that stays red gets its new failure output and tries again.',
+    detail: 'It runs free and offline by default on local models through Ollama, with Gemini, Fireworks AI or any OpenAI-compatible server as optional extra lanes. Your project isn\'t touched until you press Apply.',
+    status: 'On a Mac laptop, a 7B model fixed the quick_cart demo in 19.7 s, on its first round. The harder demo, Indian lakh/crore rupee formatting, is still unsolved: a 14B model on a university GPU found no fix in 3 or in 6 rounds. The README reports both.',
+  },
+  openapply: {
+    what: 'OpenApply is a free, open-source job search agent you run yourself: it pulls open roles from company boards, scores each one against your resume with its reasons and concerns, and pre-fills the application form for you to submit.',
+    problem: 'Paid auto-apply tools get the same complaints: matches that don\'t fit, filters that get ignored, resumes stuffed with keywords, no chance to edit before submitting, and broad access to your inbox.',
+    how: 'Tailoring may reword and reorder a resume but never add to it: every draft is checked for numbers and skills that aren\'t on the resume. The apply agent fills what your settings already answer, sends only what\'s left to a model in one call per page, and stops before Submit.',
+    detail: 'It keeps the pipeline current from your inbox over read-only IMAP, without marking, moving or deleting any mail, and everything runs on your own machine, with no subscription.',
+    status: 'The apply agent was built and tested on recorded forms, not yet in a live browser, and the README says so.',
+  },
+  notary: {
+    what: 'Notary is an admission gate for agent memory: a lesson becomes trusted only if it helps on tasks it has never seen, breaks nothing that already worked, breaks no hard business rule and comes from a source that can be trusted.',
+    problem: 'Agents that learn from experience write lessons into long-term memory and follow them in every conversation after, and most agent memory is append, then retrieve by similarity.',
+    how: 'The gate runs held-out, regression and adversarial suites with and without each candidate, three times over, and promotes, rejects or quarantines it. The gate is plain code with no LLM judge, and every admitted lesson is versioned and can be rolled back in one click.',
+    detail: 'The test bed is a refund agent for a store that doesn\'t exist. A resent poisoned lesson was stopped in 3 seconds by its similarity (0.97) to one already quarantined.',
+    status: 'Of six lessons, it promoted the one that took held-out from 18 to 42 of 42. On 40 new tasks the gate had never seen, the promoted version passed more runs (98 against 92 of 120) but broke more rules, mostly by estimating day counts instead of calling its days_since tool.',
+  },
+  'causal-crew': {
+    what: 'Causal Crew checks whether a number can be trusted before any agent explains why it moved, and stops if it can\'t. If it passes, each lead gets its own investigator with its own DuckDB database, and a judge written in plain Python compares the evidence.',
+    problem: 'When someone asks why revenue dropped 14% in two weeks, two very different things can be true: the number is wrong (a day loaded twice, a feed stopped), or something real happened.',
+    how: 'The LLM suggests leads and picks which way to drill down, but it never writes a number or a verdict. The judge checks noise with a bootstrap over days, seasonality against last year and consistency across sub-segments.',
+    detail: 'A learned investigation can be saved as a Rote Play that replays the drill-down in 1.3 s with no LLM calls.',
+    status: 'On 637,296 synthetic orders with a planted cause, it traces 58.9% of the 14.4% drop to new customers in the West and rejects the email decoy. It does attribution, not causation.',
+  },
   posthog: {
     what: 'The PostHog Engineering Impact Dashboard is a full data pipeline Puja built around one question: what does a fair, comparable measure of engineering output actually look like?',
     problem: 'Engineering teams generate a lot of data and almost no insight: commits, PRs, reviews and issues are all happening, none of it connected.',
@@ -94,6 +122,15 @@ export const PROJECT_FACTS = {
 };
 
 export const EXPERIENCE_FACTS = {
+  'Meetstream.ai': {
+    what: 'Puja is an AI Engineer at Meetstream.ai (December 2026 - Present).',
+    how: 'Puja is building AI features at an early-stage startup, working directly with the founder.',
+  },
+  'Enrich Technology Inc. (Remote)': {
+    what: 'As a Data Scientist at Enrich Technology Inc. (Remote) from March 2026 to November 2026, Puja built and maintained Python and SQL ETL pipelines that pulled operational data from 5 source systems into analytics-ready PostgreSQL tables.',
+    how: 'On that consolidated data Puja trained, evaluated and deployed forecasting models, reaching 88% accuracy, and automated the recurring reporting jobs with retry logic and validation checks, which cut manual reporting effort by 40%.',
+    detail: 'Puja also tuned warehouse schemas, indexes and queries to bring average report query latency down by about 35%, and the KPIs surfaced in stakeholder-facing Tableau dashboards.',
+  },
   'Pennant Education': {
     what: 'As an AI Engineering Intern at Pennant Education (July 2025 - September 2025), Puja built agentic RPA solutions in UiPath to automate grading and internal workflows.',
     how: 'That work was shaped into a submission for a UAE government-backed startup hackathon, where shortlisted projects got fully funded. Puja also contributed to an adaptive assessment platform that adjusted to how students were actually learning, and explored how IBM Watson fit into the broader picture.',
@@ -122,6 +159,10 @@ export const EXPERIENCE_FACTS = {
 };
 
 export const HACKATHON_FACTS = {
+  'Data & AI Hackathon (AWS Builder Loft, San Francisco)': {
+    what: 'At the Data & AI Hackathon (AWS Builder Loft, San Francisco) in September 2026, Puja worked solo and made the Top 5 with Causal Crew.',
+    how: 'Before any agent explains why a metric moved, Causal Crew checks whether the number can be trusted, and every lead gets its own investigator agent with its own DuckDB database.',
+  },
   'RWJ Health Hackathon': {
     what: 'At the RWJ Health Hackathon (October 2025), Puja was on a team of 10: four medical students and six engineers.',
     how: 'Puja owned the backend with one other engineer, building a cross-platform AI chat app that streamed responses across five LLMs simultaneously (ChatGPT, Claude, Gemini, Cohere, Mistral), with image generation and AWS Cognito auth on top.',

@@ -241,12 +241,22 @@ function buildLogHtml() {
 
 <span class="command">[2026-01-06]</span> MILESTONE   MS in Computer Science. Conferred. Done.
 
+<span class="command">[2026-03]</span>    DEPLOYED    Data Scientist @ Enrich Technology (Remote)
+                         ETL from 5 source systems, forecasting models,
+                         Tableau dashboards.
+
 <span class="command">[2026-06-01]</span> MIGRATED    San Jose, CA.
 
 <span class="command">[2026-06-13]</span> RELEASED    v25.0.0 live.
                          Status: actively seeking first full-time role.
 
+<span class="command">[2026-11]</span>    CLOSED      Enrich Technology role complete.
+
 <span class="command">[2026-11]</span>    MIGRATED    Back to Bengaluru, India.
+
+<span class="command">[2026-12]</span>    DEPLOYED    AI Engineer @ Meetstream.ai
+                         Building AI features at an early-stage startup.
+                         Status: still seeking a full-time role.
 
 <span class="command">[ACTIVE PROCESSES]</span>
 ◉ Biking           — wind in hair, zero traffic excuses
@@ -756,7 +766,8 @@ function buildSudoHireHtml() {
     `I build them because something was bothering me.<br><br>` +
     `Why are five agents running sequentially when they could finish in parallel and be done in 15 seconds? Why is Redis sitting there doing one job when it can clearly handle three? Why does "cafe" return every coffee shop in a two-mile radius when you asked for something specific?<br><br>` +
     `These questions turned into LexAI, Smart Doc Finder, LocalLens.<br>` +
-    `The questions before those turned into a production data pipeline at PostHog and a medical AI co-pilot I designed the safety boundaries for, after sitting down with nurses and a nutritionist to understand what "good" actually meant.<br><br>` +
+    `Lately they're about agents: why a coding agent keeps paying for the same failed retry (Agent Black Box), how to pull four numbers out of an earnings release without mixing them up with last year's (FinSight), and what an agent should be allowed to remember (Notary).<br>` +
+    `The questions before those turned into the data pipeline behind my own PostHog Engineering Impact Dashboard and a medical AI co-pilot I designed the safety boundaries for, after sitting down with nurses and a nutritionist to understand what "good" actually meant.<br><br>` +
     `I also compiled a memory allocator to WebAssembly at 2am once.<br>` +
     `Not for a job. Just to know I could.<br>` +
     `(Type <span class="command">sys --alloc</span> if you want to run it.)<br><br>` +
@@ -778,12 +789,15 @@ function buildDiffHtml() {
 - Academic A* / NLP coursework projects from 2022-2024
 + Production systems: PostHog dashboard, LocalLens, LexAI,
   AI Neighborhood Watch, Smart Doc Finder
++ Since then: Agent Black Box, FinSight, Patch Race, Notary,
+  Causal Crew and OpenApply
 + Live WASM systems demos (allocator, shell, thread scheduler)
   compiled from C, embedded directly in the terminal
 + Migrated to React 19 + Vite, rebuilt the terminal UI from scratch
 + Added Cogsworth, a RAG-grounded assistant that answers questions
   about this portfolio instead of just rendering static text
-+ Relocated from the East Coast to San Jose, CA
++ Relocated from the East Coast to San Jose, CA,
+  then back home to Bengaluru in November 2026
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</pre>` +
     `At 24, I was optimizing for proof. At 25, I’m optimizing for clarity. The work is still ambitious, but now I care more about what a stranger can trust in the first thirty seconds than what sounds impressive on a slide. That change made the portfolio feel quieter, more honest, and a lot more like me.`
   );
@@ -795,6 +809,7 @@ function buildPatchNotesHtml() {
     `<pre class="log-entry">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 v25.0.0 — Quarter Century Deploy (June 2026)
   ADDED:   san_jose.env — relocated cross-country
+           (retired Nov 2026: back on bengaluru.env)
   ADDED:   WASM systems demos — proof of low-level work
   ADDED:   RAG pipeline on Cogsworth — grounded AI, not hallucination
   REMOVED: imposter_syndrome.exe — deprecated after 25 years of evidence
