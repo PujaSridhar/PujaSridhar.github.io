@@ -17,6 +17,7 @@ import {
 import { getFollowScrollTop, makeCommandEntry, makeComponentEntry, makeOutputEntry, parseMarkdown } from './utils/terminalHelpers.js';
 import { applyTheme, getSavedTheme } from './utils/themeUtils.js';
 import { saveSiteSession, takeSiteSessionToRestore } from './utils/siteSession.js';
+import { runTour, tourCommandsFor, withoutTourParam } from './utils/readmeTour.js';
 import { OWN_MODEL_DOWNLOAD, OWN_MODEL_ID, browserDownloadContext, describeDownload, engineFallbackAnswer, loadOwnModel, shouldWarnBeforeDownload } from './utils/cogsworthLocal.js';
 
 function getSharedPrefix(matches) {
@@ -59,10 +60,16 @@ export default function App() {
   const [terminalMode, setTerminalMode] = useState(() => restored?.terminalMode ?? true);
   const [activeTab, setActiveTab] = useState(() => restored?.activeTab ?? 'About');
   const [showGuiHint, setShowGuiHint] = useState(() => localStorage.getItem('guiHintSeen') !== 'true');
+  // Visitors from the GitHub profile README (?from=github) get its commands
+  // replayed. Read once, so the tag being removed from the address below
+  // doesn't change it.
+  const [tourCommands] = useState(() => (restored ? null : tourCommandsFor(window.location.href)));
   const terminalRef = useRef(null);
   const followOutputRef = useRef(true);
   const restoringScrollRef = useRef(Boolean(restored));
   const inputRef = useRef(null);
+  const handleSubmitRef = useRef(null);
+  const tourDoneRef = useRef(false);
   const canvasRef = useRef(null);
   const conversationHistoryRef = useRef(Array.isArray(restored?.conversation) ? restored.conversation : []);
   const sessionStateRef = useRef(null);
@@ -470,14 +477,18 @@ export default function App() {
       });
   }
 
-  function handleSubmit(rawInput = inputValue) {
+  function handleSubmit(rawInput = inputValue, { fromTour = false } = {}) {
     const userInput = rawInput.trim();
     if (!userInput) {
       return;
     }
 
-    initAudio();
-    playSound(440, 'square', 0.08, 0.2);
+    // The tour runs before the visitor has touched the page, and browsers
+    // only allow sound after they have, so it stays quiet.
+    if (!fromTour) {
+      initAudio();
+      playSound(440, 'square', 0.08, 0.2);
+    }
 
     const normalizedFullInput = userInput.toLowerCase();
     const [commandToken, ...args] = userInput.split(/\s+/);
@@ -583,6 +594,52 @@ export default function App() {
     }
 
   }
+
+  handleSubmitRef.current = handleSubmit;
+
+  // The GitHub README tour: type and run its commands, and hand the terminal
+  // over the moment the visitor presses a key, clicks, taps or scrolls.
+  useEffect(() => {
+    if (!tourCommands) return undefined;
+    // Drop the tag from the address, so a copied or reloaded link starts fresh.
+    window.history.replaceState(window.history.state, '', withoutTourParam(window.location.href));
+    if (!terminalMode || tourDoneRef.current) return undefined;
+
+    const interruptions = ['keydown', 'pointerdown', 'wheel', 'touchstart'];
+    let typing = false;
+    const removeListeners = () => {
+      interruptions.forEach((name) => window.removeEventListener(name, takeOver, true));
+    };
+    const stop = runTour({
+      commands: tourCommands,
+      reducedMotion: Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches),
+      type: (text) => {
+        typing = true;
+        setInputValue(text);
+      },
+      submit: (command) => {
+        typing = false;
+        handleSubmitRef.current?.(command, { fromTour: true });
+      },
+      onEnd: (reason) => {
+        removeListeners();
+        if (reason === 'finished') tourDoneRef.current = true;
+      },
+    });
+    function takeOver() {
+      tourDoneRef.current = true;
+      // Clear a half-typed command so the visitor starts from an empty prompt.
+      if (typing) setInputValue('');
+      typing = false;
+      stop();
+    }
+    interruptions.forEach((name) => window.addEventListener(name, takeOver, { capture: true, passive: true }));
+
+    return () => {
+      removeListeners();
+      stop();
+    };
+  }, [tourCommands, terminalMode]);
 
   function handleKeyDown(event) {
     initAudio();
