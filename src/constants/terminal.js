@@ -11,13 +11,11 @@ export const COMMAND_NAMES = [
   'cogsworth --version',
   ...(OWN_MODEL_ID ? ['cogsworth --model'] : []),
   'availability',
-  'download resume',
   'diff',
   'patch notes',
   'sys --alloc',
   'sys --threads',
   'sys --shell',
-  'sys --status',
   'sys --help',
   'diagnostics',
   'theme --list',
@@ -38,7 +36,6 @@ export const COMMAND_NAMES = [
   'leadership',
   'resume',
   'contact',
-  'contact --schedule',
   'creator',
   'sudo hire',
   'decisions',
@@ -57,11 +54,11 @@ export const COMMAND_GROUPS = [
   },
   {
     title: 'Systems demos',
-    commands: ['sys --alloc', 'sys --threads', 'sys --shell', 'sys --status'],
+    commands: ['sys --alloc', 'sys --threads', 'sys --shell'],
   },
   {
     title: 'Contact & hiring',
-    commands: ['contact', 'contact --schedule', 'availability', 'resume', 'download resume', 'sudo hire'],
+    commands: ['contact', 'availability', 'resume', 'sudo hire'],
   },
   {
     title: 'Terminal',
@@ -83,12 +80,7 @@ export const COMMAND_MANUALS = {
   availability: {
     summary: 'Show current job search availability.',
     usage: 'availability',
-    description: 'Shows open role types, preferred location setup, and immediate start status.',
-  },
-  'download resume': {
-    summary: 'Download the resume PDF without leaving the terminal.',
-    usage: 'download resume',
-    description: 'Triggers a browser download for the latest resume and prints the direct file link.',
+    description: 'Shows open role types, preferred location setup, and start date.',
   },
   diff: {
     summary: 'Show what changed between the last two release markers.',
@@ -119,11 +111,6 @@ export const COMMAND_MANUALS = {
     summary: 'Preview the shell demo workspace.',
     usage: 'sys --shell',
     description: 'Reserved sys namespace entry for the mini shell demo linked against the allocator project.',
-  },
-  'sys --status': {
-    summary: 'Print live terminal diagnostics.',
-    usage: 'sys --status',
-    description: 'Prints the same one-shot diagnostics block as diagnostics, using live browser and session stats.',
   },
   'sys --help': {
     summary: 'List available sys namespace commands.',
@@ -224,11 +211,6 @@ export const COMMAND_MANUALS = {
     summary: 'Show contact links.',
     usage: 'contact',
     description: 'Prints email, LinkedIn, GitHub and Medium contact paths.',
-  },
-  'contact --schedule': {
-    summary: 'Open the scheduling link directly.',
-    usage: 'contact --schedule',
-    description: 'Shows the Calendly link so recruiters can book time without hunting for it.',
   },
   creator: {
     summary: 'Show the signature ASCII creator card.',

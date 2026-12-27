@@ -97,9 +97,8 @@ function buildSysHelpHtml(unknownSubcommand = '') {
     `${unknownNotice}` +
     `<span class="command">sys --alloc</span> - allocator benchmark preview<br>` +
     `<span class="command">sys --threads</span> - threading and concurrency preview<br>` +
-    `<span class="command">sys --shell</span> - mini shell demo preview<br>` +
-    `<span class="command">sys --status</span> - live terminal diagnostics<br><br>` +
-    `Use <span class="command">man sys --alloc</span>, <span class="command">man sys --threads</span>, <span class="command">man sys --shell</span>, or <span class="command">man sys --status</span> for details.`
+    `<span class="command">sys --shell</span> - mini shell demo preview<br><br>` +
+    `Use <span class="command">man sys --alloc</span>, <span class="command">man sys --threads</span>, or <span class="command">man sys --shell</span> for details.`
   );
 }
 
@@ -306,7 +305,7 @@ function buildAvailabilityHtml() {
     `<div class="skills-category-title">Availability</div>` +
     `Open to <span class="command">SWE</span>, <span class="command">AI</span>, and <span class="command">Data Engineering</span> roles.<br>` +
     `Location: <span class="command">Bengaluru, India</span> - open to roles in India and the US, and to remote<br>` +
-    `Start date: <span class="command">available immediately</span>`
+    `Start date: <span class="command">flexible</span>`
   );
 }
 
@@ -772,7 +771,7 @@ function buildSudoHireHtml() {
     `Not for a job. Just to know I could.<br>` +
     `(Type <span class="command">sys --alloc</span> if you want to run it.)<br><br>` +
     `MS Computer Science, Rutgers. January 2026.<br>` +
-    `Bengaluru, India. Available immediately.<br>` +
+    `Bengaluru, India. Start date flexible.<br>` +
     `Looking for roles where intelligence and infrastructure actually have to talk to each other.<br><br>` +
     `Resume: <a href="${RESUME_URL}" target="_blank" rel="noreferrer" class="link">PujaSridhar_Resume.pdf</a><br>` +
     `Schedule: <a href="${CALENDLY_URL}" target="_blank" rel="noreferrer" class="link">Book time with me</a><br><br>` +
@@ -940,7 +939,7 @@ export function getCommandEntries(command) {
       return [
         makeOutputEntry(
           `<div class="skills-category-title">[DIAGNOSTICS]</div>` +
-            `Run <span class="command">diagnostics</span> or <span class="command">sys --status</span> in the terminal for live runtime stats.`
+            `Run <span class="command">diagnostics</span> in the terminal for live runtime stats.`
         ),
       ];
     case 'help':
@@ -973,13 +972,6 @@ export function getCommandEntries(command) {
       return [makeOutputEntry(buildResumeHtml())];
     case 'contact':
       return [makeOutputEntry(buildContactHtml())];
-    case 'contact --schedule':
-      return [
-        makeOutputEntry(
-          `<div class="skills-category-title">Schedule</div>` +
-            `Book time here: <a href="${CALENDLY_URL}" target="_blank" rel="noreferrer" class="link">${CALENDLY_URL}</a>`
-        ),
-      ];
     case 'creator':
       return [makeOutputEntry(
         `<div class="creator-portrait-wrapper">` +
