@@ -314,6 +314,8 @@ export const portfolioData = {
         }
     ],
     certifications: [
+        { name: "Claude Partner Badge - Claude Code", issuer: "Anthropic", url: "https://www.credly.com/badges/8ed04d20-5640-43b8-89b9-99dbedeae7d9" },
+        { name: "Agentic AI Foundations Associate", issuer: "Oracle" },
         { name: "Academy Accreditation - Generative AI Fundamentals", issuer: "Databricks", url: "https://credentials.databricks.com/2526c33a-4740-4a6d-bb85-800b03abb9b4#acc.n7JYaGTp" },
         { name: "Academy Accreditation - Databricks Fundamentals", issuer: "Databricks", url: "https://credentials.databricks.com/b5972ee4-a9b9-439a-84d4-f84a6bd04326#acc.2RYi5IGo" },
         { name: "Oracle Cloud Infrastructure 2023 Foundations Associate", issuer: "Oracle", url: "https://drive.google.com/file/d/1HiIjc0MNB5iEeUawWgNuQVs051v2f7mu/view?usp=sharing" },
