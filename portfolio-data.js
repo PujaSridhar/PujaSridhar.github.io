@@ -75,6 +75,34 @@ export const portfolioData = {
             url: "https://github.com/PujaSridhar/agent-blackbox"
         },
         {
+            name: "Patch Race",
+            slug: "patch-race",
+            tagline: "Hands one failing test to several models at once and keeps the first fix your own tests prove",
+            tech: "Python (standard library only) · Ollama · OpenAI-compatible streaming · Gemini / Fireworks AI lanes (optional) · single-file HTML race view",
+            date: "December 2026",
+            featured: true,
+            desc: [
+                "A red test blocks a merge, and a coding assistant usually answers it with a suggestion you still have to check. Patch Race changes what comes back: a patch that has already passed your tests. It hands one failing test suite to several model lanes at the same time, each trying a different approach (smallest change, root cause, edge cases, clean rewrite), applies each fix in its own sandbox copy of the project, and the first lane your real tests prove wins.",
+                "It runs free and offline by default on local models through Ollama, with Gemini, Fireworks AI or any OpenAI-compatible server as optional extra lanes. It can't cheat: edits to test files or to paths that leave the project, and edits quoting code that isn't in the file, are all rejected. A lane that stays red gets its new failure output and tries again, and an attempt that repeats an earlier one is caught before the tests run again. Your project isn't touched until you press Apply.",
+                "On a Mac laptop, a 7B model fixed the quick_cart demo in 19.7 s, on its first round. The harder demo, Indian lakh/crore rupee formatting, is still unsolved: a 14B model on a university GPU found no fix in 3 or in 6 rounds, though its 4 lanes together took 207 s against 821 s back to back. The README reports both."
+            ],
+            url: "https://github.com/PujaSridhar/patch-race"
+        },
+        {
+            name: "OpenApply",
+            slug: "openapply",
+            tagline: "A free, open-source job search agent you run yourself: it finds, scores, drafts and pre-fills, and you press Submit",
+            tech: "Python · SQLite · Playwright · Greenhouse, Lever, Ashby, SmartRecruiters + Workday public endpoints · read-only IMAP · Gemini / Groq / Ollama (optional) · system keyring",
+            date: "December 2026",
+            featured: true,
+            desc: [
+                "Paid auto-apply tools get the same complaints: matches that don't fit, filters that get ignored, resumes stuffed with keywords, no chance to edit before submitting, and broad access to your inbox. OpenApply makes the opposite choices. It pulls open roles from company boards on Greenhouse, Lever, Ashby, SmartRecruiters and Workday through their public endpoints, scores each one against your resume with its reasons and concerns, and applies hard filters that always hold: title, seniority, location, citizenship or clearance, visa sponsorship and posting age.",
+                "Tailoring may reword and reorder a resume but never add to it. Every draft is checked for numbers and skills that aren't on the resume, and a failing bullet falls back to the original wording. The apply agent opens the real form, fills what your settings already answer, sends only what's left to a model in one call per page (never your name, email or phone), and stops before Submit. It never ticks a box, answers demographic questions, creates an account or solves a captcha.",
+                "It keeps the pipeline current from your inbox over read-only IMAP, moving applications forward (received, assessment, interview, offer) without marking, moving or deleting any mail, and a daily autopilot queues the best new matches with a resume made for each. Everything runs on your own machine, with no subscription. The apply agent was built and tested on recorded forms, not yet in a live browser, and the README says so."
+            ],
+            url: "https://github.com/PujaSridhar/openapply"
+        },
+        {
             name: "FinSight",
             slug: "finsight",
             tagline: "A Mistral-7B model trained to read an earnings press release and return its key figures as JSON",
@@ -102,6 +130,34 @@ export const portfolioData = {
                 "The rule weights were set by hand, so I built an eval harness to fit them: a sampler that aims for rule coverage, Spearman and weighted kappa, and a fitter that only writes new weights when they beat the hand-set ones on held-out outfits. Against a synthetic rater it moved both planted weights the right way. Next are real expert labels (none yet) and garment segmentation, a Mask2Former model on Fashionpedia that is written but not yet trained."
             ],
             url: "https://github.com/PujaSridhar/silhouette"
+        },
+        {
+            name: "Notary",
+            slug: "notary",
+            tagline: "An admission gate for agent memory: a learned lesson is kept only if it helps, breaks nothing and comes from a source it can trust",
+            tech: "Python · MongoDB Atlas (Vector Search, transactions, change streams) · Atlas Agent Engine · Voyage AI · OpenAI · ElevenLabs · FastAPI",
+            date: "October 2026",
+            featured: true,
+            desc: [
+                "Agents that learn from experience write lessons into long-term memory and follow them in every conversation after, and most agent memory is append, then retrieve by similarity. Notary sits between the agent and that memory. A lesson becomes trusted only if it helps on tasks it has never seen, breaks nothing that already worked, breaks no hard business rule and comes from a source that can be trusted. Every admitted lesson is versioned, linked to its evidence and can be rolled back in one click, and the gate is plain code with no LLM judge.",
+                "The test bed is a refund agent for a store that doesn't exist. The gate runs held-out, regression and adversarial suites with and without each candidate, three times over, and promotes, rejects or quarantines it. Of six lessons, it promoted the one that took held-out from 18 to 42 of 42, quarantined an earlier draft that looked nearly as good but added 9 rule violations, rejected \"deny all refunds after 30 days\" because it turned away real defective items, and stopped a resent poisoned lesson in 3 seconds by its similarity (0.97) to one already quarantined.",
+                "Then I tested the gate itself on 40 new tasks it had never seen, full of boundary days. The promoted version passed more runs (98 against 92 of 120) and wrongly denied $43 of valid refunds per pass against $1,214, but it broke more rules, mostly by estimating day counts instead of calling its days_since tool. The gate couldn't see a weakness its suites never showed it, and the write-up says so."
+            ],
+            url: "https://github.com/PujaSridhar/Notary"
+        },
+        {
+            name: "Causal Crew",
+            slug: "causal-crew",
+            tagline: "Answers \"why did this number move?\" by checking the number is real first, then giving every lead its own investigator",
+            tech: "Python · DuckDB · Gemini via RocketRide · FastAPI · pandas · Cognee (optional memory)",
+            date: "September 2026",
+            featured: true,
+            desc: [
+                "When someone asks why revenue dropped 14% in two weeks, two very different things can be true: the number is wrong (a day loaded twice, a feed stopped), or something real happened. Causal Crew checks the number first and stops if it can't be trusted. If it passes, a planner lists the leads, each lead gets its own investigator with its own DuckDB database, and a judge written in plain Python compares the evidence. The LLM suggests leads and picks which way to drill down, but it never writes a number or a verdict.",
+                "To know whether it was right, I wrote the answer first: 637,296 synthetic orders with a planted shipping-fee rise in the West region, and a decoy email campaign that ended two days earlier. On a copy with one day loaded twice, it stops at the health check in about a second and names 3 September. On the clean data it traces 58.9% of the 14.4% drop to new customers in the West, linked to the fee change on the same day, and rejects the email decoy because the same weeks last year dropped 87% as much.",
+                "The judge checks noise with a bootstrap over days, seasonality against last year and consistency across sub-segments, and merges a lead into a stronger finding when most of its lost orders overlap. A learned investigation can be saved as a Rote Play that replays the drill-down in 1.3 s with no LLM calls. It does attribution, not causation, and so far it works on one synthetic orders table."
+            ],
+            url: "https://github.com/PujaSridhar/CausalCrew"
         },
         {
             name: "PostHog Engineering Impact Dashboard",

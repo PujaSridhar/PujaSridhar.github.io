@@ -341,6 +341,40 @@ const FEATURED_PROJECTS = {
     highlight:
       'Checked against 5,763 agent runs labelled by a published study: 82% of flagged turns were waste by the study\'s own judge (89.5% for retry loops), in under six seconds. Precise, not complete: it catches only part of the waste.',
   },
+  'patch-race': {
+    name: 'Patch Race',
+    tagline: 'Red test in, verified fix out: several models race to fix one failing test, and your own tests pick the winner',
+    tech: 'Python (standard library only) · Ollama · OpenAI-compatible streaming · Gemini / Fireworks AI lanes (optional) · single-file HTML race view',
+    github: 'https://github.com/PujaSridhar/patch-race',
+    live: null,
+    pipeline: [
+      'Run your test command once in a sandbox to capture the failure output and the source files it names',
+      'Hand it to several lanes at once, each with its own approach: smallest change, root cause, edge cases, clean rewrite',
+      'Apply each answer in a fresh sandbox copy of the project and run your real tests on it',
+      'Reject edits to test files, paths outside the project, or code that is not in the file',
+      'A red lane gets its new failure and tries again (up to --rounds); repeated attempts are caught before the tests rerun',
+      'The first lane your tests prove wins; its diff is written into the project only when you press Apply',
+    ],
+    highlight:
+      'A 7B model on a Mac laptop fixed the quick_cart demo in 19.7 s on round 1. The rupee-formatting demo is still unsolved, even by a 14B model on a GPU, whose 4 lanes took 207 s against 821 s back to back.',
+  },
+  openapply: {
+    name: 'OpenApply',
+    tagline: 'A free, open-source job search agent you run yourself. It drafts and pre-fills; you press Submit',
+    tech: 'Python · SQLite · Playwright · Greenhouse, Lever, Ashby, SmartRecruiters + Workday public endpoints · read-only IMAP · Gemini / Groq / Ollama (optional) · system keyring',
+    github: 'https://github.com/PujaSridhar/openapply',
+    live: null,
+    pipeline: [
+      'Find open roles on company boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) through their public endpoints',
+      'Hard filters that always hold: title, seniority, location, citizenship or clearance, visa sponsorship, posting age',
+      'Score each role against your resume, with the reasons and concerns behind every score',
+      'Draft tailored bullets and answers that may reword your resume but never add to it, checked for numbers and skills it does not have',
+      'Pre-fill the real application form page by page and stop before Submit; never ticks a box or answers demographic questions',
+      'Track replies from your inbox over read-only IMAP, moving each application forward',
+    ],
+    highlight:
+      'No subscription and no application credits: it runs on your own machine. The apply agent was tested on recorded forms, not yet in a live browser, and the README says so.',
+  },
   finsight: {
     name: 'FinSight',
     tagline: 'Fine-tuned Mistral-7B that turns earnings press releases into structured JSON',
@@ -375,6 +409,40 @@ const FEATURED_PROJECTS = {
     ],
     highlight:
       'A JavaScript port of the rules runs the interactive demo and replays 76 cases from the Python engine, matching all 76. Expert labels and the W1 garment segmenter are next.',
+  },
+  notary: {
+    name: 'Notary',
+    tagline: 'Admission control for agent memory: a lesson is kept only if it helps, breaks nothing and comes from a trusted source',
+    tech: 'Python · MongoDB Atlas (Vector Search, transactions, change streams) · Atlas Agent Engine · Voyage AI · OpenAI · ElevenLabs · FastAPI',
+    github: 'https://github.com/PujaSridhar/Notary',
+    live: null,
+    pipeline: [
+      'A refund agent proposes lessons from its grouped failures, or they are pulled out of customer chats and calls',
+      'Atlas Vector Search compares each candidate with lessons already quarantined, as a fast first check',
+      'Run held-out, regression and adversarial suites with and without the lesson, three times each',
+      'A deterministic grader checks every decision against hard business rules; no LLM judge',
+      'Promote, reject or quarantine; a promotion or rollback is one multi-document transaction',
+      'Trusted lessons live in Atlas Agent Engine procedural memory, where the gate is the only writer',
+    ],
+    highlight:
+      'Of six lessons, it promoted the good one (held-out 18 to 42 of 42) and quarantined a near-identical draft that added 9 rule violations. A separate test of the gate showed what its suites could not see.',
+  },
+  'causal-crew': {
+    name: 'Causal Crew',
+    tagline: 'Checks whether a moved number is real, then gives every lead its own investigator and lets the evidence decide',
+    tech: 'Python · DuckDB · Gemini via RocketRide · FastAPI · pandas · Cognee (optional memory)',
+    github: 'https://github.com/PujaSridhar/CausalCrew',
+    live: null,
+    pipeline: [
+      'Health check first: freshness, row counts, duplicate ids, null spikes, unit breaks; any failure stops the run',
+      'A planner turns the biggest movers and matching changelog notes into leads; the LLM may add leads, never remove them',
+      'Each lead gets its own investigator and its own DuckDB database, drilling down two levels in parallel',
+      'A plain-Python judge checks noise, seasonality, consistency and timing, and merges overlapping leads',
+      'The report shows the SQL behind every number; the LLM never writes a number or a verdict',
+      'A learned investigation can be saved as a Rote Play that replays it with no LLM calls',
+    ],
+    highlight:
+      'On 637,296 synthetic orders with a planted cause, it traces 58.9% of a 14.4% drop to new West customers on the day of a fee change, and rejects a seasonal email decoy.',
   },
   posthog: {
     name: 'PostHog Engineering Impact Dashboard',
