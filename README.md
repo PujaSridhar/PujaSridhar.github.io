@@ -42,13 +42,20 @@ Type `help` to see what's available. Type `diff` or `patch notes` if you want th
 
 | Project | Stack | Live |
 |---|---|---|
+| Agent Black Box | Python · DuckDB · Claude Code + Codex CLI traces · Claude Code hooks | — |
+| Patch Race | Python (standard library only) · Ollama · OpenAI-compatible streaming | — |
+| OpenApply | Python · SQLite · Playwright · public job board endpoints · read-only IMAP | — |
+| FinSight | Mistral-7B · QLoRA · Transformers · vLLM · FastAPI · SEC EDGAR + XBRL | — |
+| Silhouette | Python · OR-Tools CP-SAT · YAML rules engine · JavaScript | — |
+| Notary | Python · MongoDB Atlas · Atlas Agent Engine · Voyage AI · OpenAI · ElevenLabs | — |
+| Causal Crew | Python · DuckDB · Gemini via RocketRide · FastAPI | — |
 | PostHog Engineering Impact Dashboard | Airflow · dbt · PostgreSQL · FastAPI · Redis · React | [↗](https://posthog-impact-dashboard-pujasridhar2001.vercel.app/) |
 | LocalLens | FastAPI · React · Groq · Google Places API · Foursquare | [↗](https://local-lens-six.vercel.app/) |
 | LexAI | Gemini 2.5 Flash · Vercel Serverless · Node.js | [↗](https://lexai-gem.vercel.app/) |
 | AI Neighborhood Watch | Flask · PostgreSQL · Gemini · ElevenLabs · Leaflet.js | [↗](https://ai-neighborhood-watch.vercel.app/) |
 | Smart Doc Finder | Python · Redis · MongoDB · React · Docker | — |
 
-Run `projects <slug>` in the terminal (e.g. `projects locallens`) to see the full pipeline, stack details, and screenshots.
+Run `projects <slug>` in the terminal (e.g. `projects patch-race`) to see the full pipeline, stack details, and screenshots.
 
 ---
 
