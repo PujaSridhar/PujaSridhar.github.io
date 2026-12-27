@@ -1319,7 +1319,7 @@
   },
   {
     "q": "What hackathons has she done?",
-    "a": "Puja's hackathons:\n**RWJ Health Hackathon** (October 2025, Team of 10 (4 medical students, 6 engineers))\n**HackRU** (September 2025, Solo)\n**Redis Hackathon (Dev.to)** (Summer 2025, Team of 2)\nAsk about any of them for details.",
+    "a": "Puja's hackathons:\n**Data & AI Hackathon (AWS Builder Loft, San Francisco)** (September 2026, Solo)\n**RWJ Health Hackathon** (October 2025, Team of 10 (4 medical students, 6 engineers))\n**HackRU** (September 2025, Solo)\n**Redis Hackathon (Dev.to)** (Summer 2025, Team of 2)\nAsk about any of them for details.",
     "intent": "hackathons",
     "entity": null,
     "sources": [
@@ -1330,7 +1330,7 @@
   },
   {
     "q": "List the hackathons Puja has participated in",
-    "a": "Puja's hackathons:\n**RWJ Health Hackathon** (October 2025, Team of 10 (4 medical students, 6 engineers))\n**HackRU** (September 2025, Solo)\n**Redis Hackathon (Dev.to)** (Summer 2025, Team of 2)\nAsk about any of them for details.",
+    "a": "Puja's hackathons:\n**Data & AI Hackathon (AWS Builder Loft, San Francisco)** (September 2026, Solo)\n**RWJ Health Hackathon** (October 2025, Team of 10 (4 medical students, 6 engineers))\n**HackRU** (September 2025, Solo)\n**Redis Hackathon (Dev.to)** (Summer 2025, Team of 2)\nAsk about any of them for details.",
     "intent": "hackathons",
     "entity": null,
     "sources": [

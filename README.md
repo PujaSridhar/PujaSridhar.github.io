@@ -22,7 +22,7 @@ Type `help` to see what's available. Type `diff` or `patch notes` if you want th
 
 | Command | What it does |
 |---|---|
-| `log` | My career as a system log — from Bangalore to San Jose |
+| `log` | My career as a system log — from Bangalore to New Jersey, San Jose and back to Bengaluru |
 | `projects <slug>` | Deep-dive on a project: pipeline, stack, highlights, screenshots |
 | `diff` | What changed between v24 and v25 of me |
 | `patch notes` | v25.0.0 release notes — deprecations, additions, known bugs |
@@ -63,6 +63,7 @@ Run `projects <slug>` in the terminal (e.g. `projects patch-race`) to see the fu
 
 | Hackathon | Date | Built | Team |
 |---|---|---|---|
+| Data & AI Hackathon (AWS Builder Loft, SF) | Sept 2026 | Causal Crew, checks whether a moved metric is real, then sends an investigator agent after each lead. Top 5 | Solo |
 | RWJ Health Hackathon | Oct 2025 | Cross-platform AI chat app — 5 LLMs, streaming, AWS Cognito auth | 10 (4 med students, 6 engineers) |
 | HackRU | Sept 2025 | AI Neighborhood Watch — real-time incident map + ElevenLabs audio briefings | Solo |
 | Redis Hackathon (Dev.to) | Summer 2025 | Smart Doc Finder — Redis Streams + vector search + semantic caching | 2 |

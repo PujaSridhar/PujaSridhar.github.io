@@ -240,6 +240,8 @@ export function buildDataset({ seed = 7 } = {}) {
   // ----- experience -----
   const expByCompany = new Map(data.experience.map(e => [e.company, e]));
   const expQuestions = {
+    'Meetstream.ai': ['Meetstream.ai', 'Meetstream'],
+    'Enrich Technology Inc. (Remote)': ['Enrich Technology', 'Enrich'],
     'Pennant Education': ['Pennant Education', 'Pennant'],
     'Rutgers University - School of Communication and Information': ['the TA role at Rutgers', 'the teaching assistant job'],
     'Rutgers University': ['the grader job at Rutgers', 'the Computer Science Grader role'],
@@ -307,6 +309,10 @@ export function buildDataset({ seed = 7 } = {}) {
     blackbox: ['Agent Black Box', 'agent black box', 'the black box'],
     finsight: ['FinSight', 'finsight'],
     silhouette: ['Silhouette'],
+    'patch-race': ['Patch Race', 'patch race'],
+    openapply: ['OpenApply', 'openapply'],
+    notary: ['Notary'],
+    'causal-crew': ['Causal Crew', 'causal crew'],
     posthog: ['the PostHog dashboard', 'the PostHog Engineering Impact Dashboard', 'PostHog'],
     locallens: ['LocalLens', 'local lens'],
     lexai: ['LexAI', 'lexai'],
@@ -389,9 +395,9 @@ export function buildDataset({ seed = 7 } = {}) {
     add('hackathon-list', fill(t, R), /won/.test(t) ? `I don't have anything in Puja's portfolio about hackathon wins. ${a}` : a, { gold: [{ id: 'overview:hackathons' }], allow: ['wins', 'won'] });
   }
   for (const t of ['Which hackathon did {S} do alone?', 'Has {S} ever done a hackathon by {O}self?', 'Did {S} ever compete solo?']) {
-    add('hackathon', fill(t, R).replace(/herself|Pujaself/, m => (m === 'Pujaself' ? 'Puja\'s own' : m)), `${HACKATHON_FACTS.HackRU.what} ${HACKATHON_FACTS.HackRU.how}`, { gold: [{ entity: 'HackRU' }] });
+    add('hackathon', fill(t, R).replace(/herself|Pujaself/, m => (m === 'Pujaself' ? 'Puja\'s own' : m)), `${HACKATHON_FACTS.HackRU.what} ${HACKATHON_FACTS['Data & AI Hackathon (AWS Builder Loft, San Francisco)'].what}`, { gold: [{ entity: 'HackRU' }, { entity: 'Data & AI Hackathon (AWS Builder Loft, San Francisco)' }] });
   }
-  const hackNames = { 'RWJ Health Hackathon': ['the RWJ Health Hackathon', 'RWJ'], HackRU: ['HackRU'], 'Redis Hackathon (Dev.to)': ['the Redis Hackathon', 'the Dev.to Redis hackathon'] };
+  const hackNames = { 'RWJ Health Hackathon': ['the RWJ Health Hackathon', 'RWJ'], HackRU: ['HackRU'], 'Data & AI Hackathon (AWS Builder Loft, San Francisco)': ['the Data & AI Hackathon', 'the AWS Builder Loft hackathon'], 'Redis Hackathon (Dev.to)': ['the Redis Hackathon', 'the Dev.to Redis hackathon'] };
   for (const [name, f] of Object.entries(HACKATHON_FACTS)) {
     const h = data.hackathons.find(x => x.name === name);
     if (!h) throw new Error(`facts.js names an unknown hackathon: ${name}`);

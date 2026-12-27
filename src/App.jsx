@@ -397,10 +397,6 @@ export default function App() {
   function handleSysCommand(subcommand) {
     const normalizedSubcommand = subcommand.trim().toLowerCase();
 
-    if (normalizedSubcommand === '--status') {
-      return [getDiagnosticsEntry()];
-    }
-
     if (normalizedSubcommand === '--alloc') {
       return [makeComponentEntry('alloc')];
     }
@@ -502,6 +498,7 @@ export default function App() {
       return;
     }
 
+    // `download resume` is a quiet alias: not listed in help, kept for anyone who types it.
     if (normalizedFullInput === 'download resume') {
       triggerResumeDownload(RESUME_URL);
       recordCommand(userInput);
