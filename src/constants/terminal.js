@@ -223,7 +223,7 @@ export const COMMAND_MANUALS = {
   contact: {
     summary: 'Show contact links.',
     usage: 'contact',
-    description: 'Prints email, LinkedIn, and GitHub contact paths.',
+    description: 'Prints email, LinkedIn, GitHub and Medium contact paths.',
   },
   'contact --schedule': {
     summary: 'Open the scheduling link directly.',

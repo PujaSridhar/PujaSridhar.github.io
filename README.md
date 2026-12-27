@@ -199,7 +199,7 @@ npm run preview    # local preview of the production build
 
 ## Blog
 
-Posts live at [pujasridhar.github.io/blog](https://pujasridhar.github.io/blog/), with an RSS feed at [/blog/rss.xml](https://pujasridhar.github.io/blog/rss.xml). The terminal's `blog` command and the standard view's Blog tab list them.
+Posts live at [pujasridhar.github.io/blog](https://pujasridhar.github.io/blog/), with an RSS feed at [/blog/rss.xml](https://pujasridhar.github.io/blog/rss.xml). The terminal's `blog` command and the standard view's Blog tab list them, and link to my personal writing on [Medium](https://medium.com/@pujasridhar28).
 
 The blog pages share the site's header, background and colour themes: a theme or light/dark mode picked on the site carries over, and going back to the site picks up the terminal where the visitor left it.
 

@@ -569,7 +569,8 @@ function formatPostDate(date) {
 export function buildBlogHtml(posts = blogPosts) {
   const header =
     `<div class="skills-category-title">Blog</div>` +
-    `<a href="/blog/" class="link">pujasridhar.github.io/blog</a> · <a href="/blog/rss.xml" class="link">RSS</a><br><br>`;
+    `<a href="/blog/" class="link">pujasridhar.github.io/blog</a> · <a href="/blog/rss.xml" class="link">RSS</a>` +
+    ` · <a href="${portfolioData.contact.medium}" target="_blank" rel="noreferrer" class="link">personal writing on Medium</a><br><br>`;
 
   if (!posts.length) {
     return `${header}total 0<br>No posts yet. The first one is on its way.`;
@@ -743,6 +744,7 @@ function buildContactHtml() {
     `Email: <a href="${EMAIL_HREF}" class="link">${portfolioData.contact.email}</a><br>` +
     `LinkedIn: <a href="${portfolioData.contact.linkedin}" class="link">${portfolioData.contact.linkedin}</a><br>` +
     `GitHub: <a href="${portfolioData.contact.github}" class="link">${portfolioData.contact.github}</a><br>` +
+    `Medium: <a href="${portfolioData.contact.medium}" target="_blank" rel="noreferrer" class="link">${portfolioData.contact.medium}</a> (personal writing)<br>` +
     `Schedule: <a href="${CALENDLY_URL}" target="_blank" rel="noreferrer" class="link">${CALENDLY_URL}</a>`
   );
 }

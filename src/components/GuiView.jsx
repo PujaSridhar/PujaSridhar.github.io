@@ -198,7 +198,7 @@ export function GuiView({ activeTab, onTabChange, footerHtml }) {
         {activeTab === 'Blog' && (
           <div className="tab-content active">
             <div className="gui-item">
-              <a href="/blog/" className="link">All posts</a> · <a href="/blog/rss.xml" className="link">RSS</a>
+              <a href="/blog/" className="link">All posts</a> · <a href="/blog/rss.xml" className="link">RSS</a> · <a href={portfolioData.contact.medium} target="_blank" rel="noreferrer" className="link">Personal writing on Medium</a>
             </div>
             {blogPosts.length === 0 ? (
               <p>No posts yet. The first one is on its way.</p>
@@ -234,6 +234,10 @@ export function GuiView({ activeTab, onTabChange, footerHtml }) {
             <div className="gui-item">
               <div className="gui-item-title">GitHub</div>
               <a href={portfolioData.contact.github} target="_blank" rel="noreferrer" className="link">{portfolioData.contact.github}</a>
+            </div>
+            <div className="gui-item">
+              <div className="gui-item-title">Personal writing (Medium)</div>
+              <a href={portfolioData.contact.medium} target="_blank" rel="noreferrer" className="link">{portfolioData.contact.medium}</a>
             </div>
             <div className="gui-item">
               <div className="gui-item-title">Schedule a call</div>
